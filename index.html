@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suyash Shukla · #0062AD</title>
+  <meta name="description" content="Suyash Shukla: full-stack engineer, ML practitioner and wannabe polymath. CS @ MMMUT, Data Science @ IIT Madras.">
+  <meta property="og:title" content="Suyash Shukla · #0062AD">
+  <meta property="og:description" content="Full-stack engineer, ML practitioner and wannabe polymath. This site is trying to pay for its own domain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@HeyItsSuyash">
+  <meta name="theme-color" content="#0062AD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ───────── HERO CARD ───────── -->
+  <header class="stage" id="top" data-bg="#0062AD">
+    <article class="card card--hero" aria-label="Suyash Shukla">
+      <button class="swatch" id="heroSwatch" aria-label="Tap to change my color" style="--c:#0062AD">
+        <div class="eyes">
+          <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
+          <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
+        </div>
+        <span class="hint">tap me</span>
+      </button>
+      <div class="label">
+        <h1 class="hex" id="heroHex">#0062AD</h1>
+        <p class="name">Suyash Shukla</p>
+        <p class="meta" id="heroMood">Full-stack engineer · ML · wannabe polymath</p>
+      </div>
+    </article>
+    <a class="scroll-cue" href="#book">open the swatch book ↓</a>
+  </header>
+
+  <main id="book">
+
+    <!-- ───────── ABOUT ───────── -->
+    <section class="stage" data-bg="#F2A900">
+      <article class="card card--wide">
+        <div class="swatch swatch--text" style="--c:#F2A900">
+          <p class="big">A jack of all trades,<br>a master of some.</p>
+        </div>
+        <div class="label">
+          <h2 class="hex">#F2A900</h2>
+          <p class="name">Polymath</p>
+          <p class="meta">/ˈpɒl.i.mæθ/ (noun) A person whose expertise spans many subject areas.</p>
+          <p class="body">That brings trouble in focus, excessive juggling, a Notes app full of things to try,
+            a blog full of drafts and a GitHub full of unfinished projects. I like learning a little about a lot,
+            getting curious about something new every other week, and now and then turning that curiosity into
+            something real. CS at MMMUT, Data Science at IIT Madras, GATE CS 2026 qualified.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ───────── TIMELINE (fan deck) ───────── -->
+    <section class="stage" data-bg="#1B1B1B">
+      <article class="card card--wide">
+        <div class="swatch swatch--deck" style="--c:#1B1B1B">
+          <div class="deck" id="deck" role="tablist" aria-label="Timeline"></div>
+        </div>
+        <div class="label">
+          <h2 class="hex" id="deckHex">#000000</h2>
+          <p class="name" id="deckTitle">The ‘when’ of things</p>
+          <p class="meta" id="deckWhen">Tap a chip</p>
+          <ul class="body list" id="deckBody"></ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ───────── PROJECTS ───────── -->
+    <section class="stage stage--grid" data-bg="#E4572E">
+      <h2 class="section-title">Things I made</h2>
+      <div class="grid" id="projects"></div>
+    </section>
+
+    <!-- ───────── DOMAIN FUND ───────── -->
+    <section class="stage" id="fund" data-bg="#2BA84A">
+      <article class="card card--wide">
+        <div class="swatch swatch--fund" style="--c:#2BA84A">
+          <div class="jar" aria-hidden="true">
+            <div class="jar-fill" id="jarFill"></div>
+            <span class="jar-pct" id="jarPct">0%</span>
+          </div>
+        </div>
+        <div class="label">
+          <h2 class="hex">#2BA84A</h2>
+          <p class="name">This site pays for itself</p>
+          <p class="meta"><span id="fundRaised">₹0</span> of <span id="fundGoal">₹1,199</span> for next year's domain · renews <span id="fundDate">Dec 2027</span></p>
+          <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+          <p class="body">Last year I paid for suyashshukla.com myself. This year the site is supposed to earn it.
+            Chip in, adopt a color below, or hire me and fund it the honest way.</p>
+          <div class="actions" id="fundActions"></div>
+          <p class="upi-note" id="upiNote" hidden></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ───────── ADOPT A COLOR ───────── -->
+    <section class="stage stage--grid" id="adopt" data-bg="#7B2CBF">
+      <h2 class="section-title">Adopt a color</h2>
+      <p class="section-sub">Pick any hex. For <b id="adoptPrice">₹99</b> it gets a permanent card on this wall with your name on it, and every rupee goes to the domain fund.</p>
+      <div class="adopt-form">
+        <input type="color" id="adoptPicker" value="#FF5DA2" aria-label="Pick a color">
+        <input type="text" id="adoptName" placeholder="Your name" maxlength="28" aria-label="Your name">
+        <button class="btn btn--light" id="adoptGo">Adopt it</button>
+      </div>
+      <div class="grid grid--small" id="wall"></div>
+    </section>
+
+    <!-- ───────── CONTACT ───────── -->
+    <section class="stage" data-bg="#F7EEDD">
+      <article class="card card--hero card--contact">
+        <div class="swatch" style="--c:#111">
+          <div class="eyes eyes--sleepy">
+            <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
+            <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
+          </div>
+        </div>
+        <div class="label">
+          <h2 class="hex">#111111</h2>
+          <p class="name">Say hi</p>
+          <nav class="links" id="links"></nav>
+          <p class="meta quote">“The woods are lovely, dark and deep, but I have promises to keep.” · Robert Frost</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
