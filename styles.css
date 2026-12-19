@@ -408,3 +408,20 @@ body.scrolled .nav { top: 12px; }
 .hero-name { top: 136px; }
 .nav-cta { white-space: nowrap; }
 @media (max-width: 900px) { .hero { padding-top: 116px; } .hero-name { top: 0; } .nav-cta { font-size: 14px; } }
+
+/* ── Navbar v3: every link is a section's creature; you always know where you are ── */
+.nav-links a { display: inline-flex; align-items: center; gap: 8px; }
+.nav-links a::before { background: var(--tag); }
+.nav-links a:hover, .nav-links a.is-here { color: var(--ink); }
+.nav-links a.is-here::before { transform: scale(1) rotate(-2deg); opacity: 1; }
+.nav-links a[style*="0062AD"].is-here, .nav-links a[style*="0062AD"]:hover { color: var(--paper); }
+.nl-face { width: 22px; height: 22px; flex: none; transition: transform .35s var(--out); }
+.nav-links a:hover .nl-face, .nav-links a.is-here .nl-face { transform: rotate(-14deg) scale(1.15); }
+.nav-links a.is-here .nl-face { animation: nlbob .5s steps(2) infinite alternate; }
+@keyframes nlbob { to { transform: rotate(10deg) scale(1.15) translateY(-2px); } }
+.nav-status { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 2px dashed rgba(10, 10, 10, .4); white-space: nowrap; }
+.nav-status:hover { border-color: var(--ink); border-style: solid; }
+.nav-progress { position: absolute; left: 10px; right: 10px; bottom: -3px; height: 4px; pointer-events: none; z-index: 3; }
+.nav-progress span { display: block; height: 100%; background: var(--mustard); border: 1.5px solid var(--ink); transform: scaleX(0); transform-origin: left; }
+@media (max-width: 1180px) { .nav-status { display: none; } }
+@media (max-width: 900px) { .nav-links { display: none; } }

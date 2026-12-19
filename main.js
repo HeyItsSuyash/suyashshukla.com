@@ -24,7 +24,7 @@
   }
 
   /* ── Live clock (India time) ── */
-  var clock = $("#clock");
+  var clock = $("#clock") || document.createElement("span");
   function tickClock() { clock.textContent = new Date().toLocaleTimeString("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", second: "2-digit" }); }
   tickClock(); setInterval(tickClock, 1000);
 
@@ -38,6 +38,11 @@
     lastY = y;
     if (!reduce && y < hero.offsetHeight) $(".hero-name").style.transform = "translateY(" + (y * 0.35) + "px)";
     revealWords();
+    var max = document.documentElement.scrollHeight - innerHeight;
+    $("#navProgress").style.transform = "scaleX(" + (max > 0 ? y / max : 0) + ")";
+    var cur = null;
+    $$("[data-spy]").forEach(function (a) { var s = document.getElementById(a.dataset.spy); if (s && !s.hidden && s.getBoundingClientRect().top < innerHeight * .45) cur = a; });
+    $$("[data-spy]").forEach(function (a) { a.classList.toggle("is-here", a === cur); });
   }
   window.addEventListener("scroll", onScroll, { passive: true });
 
