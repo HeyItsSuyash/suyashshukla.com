@@ -19,7 +19,7 @@
   card.addEventListener("click", function () {
     mood = (mood + 1) % MOODS.length;
     card.style.background = MOODS[mood][0];
-    moodName.textContent = "Mood · " + MOODS[mood][1];
+    moodName.textContent = MOODS[mood][1];
   });
 
   /* ── My story: ten-page binder ── */
