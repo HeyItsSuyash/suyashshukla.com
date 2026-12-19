@@ -33,6 +33,7 @@
   function onScroll() {
     var y = window.scrollY, hb = hero.offsetHeight - 60, ft = foot.getBoundingClientRect().top;
     nav.classList.toggle("on-light", y > hb && ft > 60);
+    document.body.classList.toggle("scrolled", y > 40);
     nav.classList.toggle("hide", y > lastY && y > hb + 200);
     lastY = y;
     if (!reduce && y < hero.offsetHeight) $(".hero-name").style.transform = "translateY(" + (y * 0.35) + "px)";
@@ -73,25 +74,6 @@
   }
   if (reduce) words.forEach(function (w) { w.classList.add("on"); });
 
-  /* ── Eye card: pupils follow the pointer anywhere, tap to change mood ── */
-  var MOODS = [["#F2A900", "Curious"], ["#E4572E", "Shipping"], ["#0A0A0A", "Debugging"], ["#4D91C6", "Studying"], ["#00335A", "Thinking"]];
-  var mood = 0, card = $("#eyecard"), pupils = $$("[data-pupil]");
-  window.addEventListener("pointermove", function (e) {
-    var r = card.getBoundingClientRect();
-    if (r.bottom < 0) return;
-    pupils.forEach(function (p) {
-      var er = p.parentNode.getBoundingClientRect();
-      var x = e.clientX - (er.left + er.width / 2), y = e.clientY - (er.top + er.height / 2);
-      var d = Math.hypot(x, y) || 1, k = Math.min(1, d / 200) * 70;
-      p.style.transform = "translate(" + (x / d * k) + "%," + (y / d * k) + "%)";
-    });
-  });
-  card.addEventListener("click", function () {
-    mood = (mood + 1) % MOODS.length;
-    $(".ec-eyes", card).style.background = MOODS[mood][0];
-    $("#moodName").textContent = MOODS[mood][1];
-  });
-
   /* ── Custom cursor + magnetic buttons ── */
   var cur = $("#cursor"), curLabel = $("#cursorLabel");
   if (fine && !reduce) {
@@ -112,173 +94,90 @@
     });
   } else cur.remove();
 
-  /* ── Work slider: arrows, keys, drag ── */
-  var track = $("#workTrack"), slides = $$("[data-slide]", track), pi = 0;
-  var prev = $("#prevWork"), next = $("#nextWork");
-  function go(i) {
-    pi = Math.max(0, Math.min(slides.length - 1, i));
-    track.style.transform = "translateX(" + (slides[0].offsetLeft - slides[pi].offsetLeft) + "px)";
-    $("#workCount").textContent = String(pi + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2, "0");
-    $("#workBar").style.width = ((pi + 1) / slides.length * 100) + "%";
-    prev.disabled = pi === 0; next.disabled = pi === slides.length - 1;
-  }
-  prev.addEventListener("click", function () { go(pi - 1); });
-  next.addEventListener("click", function () { go(pi + 1); });
-  $("#work").addEventListener("keydown", function (e) { if (e.key === "ArrowRight") go(pi + 1); if (e.key === "ArrowLeft") go(pi - 1); });
-  var sx = null;
-  track.addEventListener("pointerdown", function (e) { sx = e.clientX; });
-  window.addEventListener("pointerup", function (e) { if (sx === null) return; var dx = e.clientX - sx; if (Math.abs(dx) > 40) go(pi + (dx < 0 ? 1 : -1)); sx = null; });
-  window.addEventListener("resize", function () { go(pi); });
-  go(0);
-
-  /* ── My story: ten chapters as an index; tap opens on touch ── */
-  // [title line 1, title line 2, when, colour, ink, facts, body]
-  var STORY = [
-   [
-    "First",
-    "Spark",
-    "Class 6 · 2016–17",
-    "#E4572E",
-    "#0A0A0A",
-    [
-     "Roboshala, IIT Roorkee",
-     "Thermacol quadcopter"
-    ],
-    "A summer robotics workshop, hobby motors and a frame made of thermacol. It never really flew, and I was hooked anyway."
-   ],
-   [
-    "Hello",
-    "HTML",
-    "Class 7 · 2017–18",
-    "#F2A900",
-    "#0A0A0A",
-    [
-     "First web page",
-     "School computer club"
-    ],
-    "SoloLearn tutorials and the thrill of seeing code show up in a browser instantly."
-   ],
-   [
-    "Maker",
-    "Mode",
-    "Class 8 · 2018–19",
-    "#4D91C6",
-    "#0A0A0A",
-    [
-     "Blender · Premiere · Photoshop",
-     "C-I-K-E search engine"
-    ],
-    "Built a search engine called Because I Know Everything, and got into the regional newspaper for a robotics showcase."
-   ],
-   [
-    "Science",
-    "Nationals",
-    "Class 9 · 2019–20",
-    "#0A0A0A",
-    "#FAF0DE",
-    [
-     "1st, regional science",
-     "Represented school at nationals"
-    ],
-    "Competitions taught me to work on analytical problems under a clock."
-   ],
-   [
-    "Code that",
-    "Helps",
-    "Class 10 · 2020–21",
-    "#0062AD",
-    "#FAF0DE",
-    [
-     "COVID-19 info site",
-     "Local helplines"
-    ],
-    "My first full-stack site, built for a real problem instead of a tutorial."
-   ],
-   [
-    "Data &",
-    "Wins",
-    "Class 11–12 · 2021–23",
-    "#F2A900",
-    "#0A0A0A",
-    [
-     "1st, national chemistry + web dev",
-     "Top 3, national Python"
-    ],
-    "Python, Pandas and scikit-learn, plus a lot of exhibitions alongside school."
-   ],
-   [
-    "Studio",
-    "Era",
-    "College · 2023–25",
-    "#E4572E",
-    "#0A0A0A",
-    [
-     "Laterally Inverted Studio",
-     "CSIS president · HackWithIndia VP"
-    ],
-    "Websites for NGOs, hackathons to organise, juniors to mentor, and a studio that became a hacker house."
-   ],
-   [
-    "Founder",
-    "Mode",
-    "EarnBuddy · 2025",
-    "#00335A",
-    "#FAF0DE",
-    [
-     "EarnBuddy CTO · 500+ users",
-     "Prayukti vLAB · 400+ students"
-    ],
-    "I learned the difference between building a project and operating a platform people depend on."
-   ],
-   [
-    "Published",
-    "Author",
-    "Research · 2026",
-    "#4D91C6",
-    "#0A0A0A",
-    [
-     "Taylor & Francis paper",
-     "GATE 2026 · IIT Madras 8.4"
-    ],
-    "Research on bias in LLMs, two degrees at once, and a GATE qualification on the side."
-   ],
-   [
-    "Still",
-    "Building",
-    "Now",
-    "#0062AD",
-    "#FAF0DE",
-    [
-     "Need Help Building? · Exaflair",
-     "The Uncertain Engineer"
-    ],
-    "Client software, production code and teaching what I learn. Chapter eleven is being drafted."
-   ]
+  /* ── Projects book: right pages turn around the spine. Arrows, keys or scrolling flip it ── */
+  var PROJECTS = [
+    { name: "Prayukti vLAB", logo: "assets/logo-prayukti.png", shot: "assets/prayukti.jpg", url: "https://mmmut.prayukti.org/", year: "2025", color: "#0062AD",
+      line: "A virtual laboratory for colleges that can't afford equipment for every student.",
+      body: "Students run real experiments in the browser, with live calculations and lab reports written for them.", stat: "400+ students", stack: "React · FastAPI · MongoDB · WebSockets · GCP" },
+    { name: "EarnBuddy", logo: "assets/logo-earnbuddy.png", shot: "assets/earnbuddy.jpg", url: "https://earnbuddy.io/", year: "2025", color: "#2F9E44",
+      line: "Where student founders and freelancers find each other.",
+      body: "I co-founded it and led the tech: domain-driven APIs, real-time chat and a Redis cache that kept it fast.", stat: "1,000+ students", stack: "Node.js · Socket.IO · Redis · MongoDB" },
+    { name: "GenWin", logo: "assets/logo-genwin.png", shot: "assets/genwin.jpg", url: "https://genwin-psi.vercel.app/", year: "2026", color: "#0A0A0A",
+      line: "Agent workflows that give the same answer twice.",
+      body: "Multi-agent pipelines orchestrated as a graph, with every output validated before it moves on.", stat: "LangGraph DAGs", stack: "LangGraph · FastAPI · Next.js · PostgreSQL" }
   ];
-  var list = $("#chapters");
-  STORY.forEach(function (c) {
-    var li = document.createElement("li"); li.className = "ch";
-    li.style.setProperty("--c", c[3]); li.style.setProperty("--fg", c[4]);
-    var when = document.createElement("span"); when.className = "mono"; when.textContent = c[2];
-    var t = document.createElement("span"); t.className = "ch-t"; t.textContent = c[0] + " " + c[1];
-    var b = document.createElement("p"); b.className = "ch-b"; b.textContent = c[6];
-    var f = document.createElement("span"); f.className = "ch-f mono"; f.textContent = c[5].join(" · "); b.appendChild(f);
-    li.appendChild(when); li.appendChild(t); li.appendChild(b);
-    li.addEventListener("click", function () { $$(".ch.open").forEach(function (o) { if (o !== li) o.classList.remove("open"); }); li.classList.toggle("open"); });
-    list.appendChild(li);
+  var book = $("#book"), stage = $("#bookStage"), N = PROJECTS.length, page = 0, leaves = [], skipScroll = false;
+  function infoHTML(p) {
+    var d = document.createElement("div"); d.className = "pg-in info";
+    d.innerHTML = '<div class="pi-head"><img alt="" width="44" height="44"><div><h3></h3><span class="mono"></span></div></div>' +
+      '<p class="pi-line"></p><p class="pi-body"></p><div class="pi-foot"><span class="pi-stat"></span><span class="mono pi-stack"></span><a class="link mono" target="_blank" rel="noopener">Visit live ↗</a></div>';
+    $("img", d).src = p.logo; $("img", d).alt = p.name + " logo"; $("h3", d).textContent = p.name; $(".pi-head .mono", d).textContent = p.year;
+    $(".pi-line", d).textContent = p.line; $(".pi-body", d).textContent = p.body; $(".pi-stat", d).textContent = p.stat; $(".pi-stack", d).textContent = p.stack; $("a", d).href = p.url;
+    return d;
+  }
+  function deskHTML(p) {
+    var d = document.createElement("div"); d.className = "pg-in desk"; d.style.setProperty("--c", p.color);
+    d.innerHTML = '<div class="monitor"><div class="screen"><img loading="lazy" draggable="false"></div><div class="chin"></div></div><div class="stand"></div><div class="mbase"></div>';
+    $("img", d).src = p.shot; $("img", d).alt = p.name + " on a desktop screen";
+    var mob = infoHTML(p); mob.classList.add("mob-info"); d.insertBefore(mob, d.firstChild);  // phones show one page: info sits above the desktop
+    return d;
+  }
+  $("#pgBase").appendChild(infoHTML(PROJECTS[0]));
+  PROJECTS.forEach(function (p, i) {
+    var leaf = document.createElement("div"); leaf.className = "leaf";
+    var front = document.createElement("div"); front.className = "pg face front"; front.appendChild(deskHTML(p));
+    var back = document.createElement("div"); back.className = "pg face back";
+    if (PROJECTS[i + 1]) back.appendChild(infoHTML(PROJECTS[i + 1]));
+    else { var e = document.createElement("div"); e.className = "pg-in end-in"; e.innerHTML = '<p class="end-n">65<small> to go</small></p><p>The next one is already open in a tab.</p>'; back.appendChild(e); }
+    leaf.appendChild(front); leaf.appendChild(back); book.appendChild(leaf); leaves.push(leaf);
+  });
+  function render(turning) {
+    leaves.forEach(function (l, i) {
+      var flipped = i < page;
+      l.classList.toggle("flipped", flipped);
+      l.style.zIndex = (i === turning) ? 100 : (flipped ? 10 + i : 10 + N - i);
+    });
+    $("#prevPage").disabled = page === 0; $("#nextPage").disabled = page === N;
+  }
+  function turn(to, fromScroll) {
+    to = Math.max(0, Math.min(N, to)); if (to === page) return;
+    var turning = to > page ? page : to; page = to; render(turning);
+    setTimeout(function () { render(-1); }, 900);
+    if (!fromScroll) {   // keep the scroll position in step, so scrolling carries on from this page
+      var r = stage.getBoundingClientRect(), span = stage.offsetHeight - innerHeight;
+      if (r.top <= 0 && r.bottom >= innerHeight) {
+        skipScroll = true; window.scrollTo(0, r.top + scrollY + span * (page + .5) / (N + 1));
+        setTimeout(function () { skipScroll = false; }, 100);
+      }
+    }
+  }
+  $("#prevPage").addEventListener("click", function () { turn(page - 1); });
+  $("#nextPage").addEventListener("click", function () { turn(page + 1); });
+  $("#work").addEventListener("keydown", function (e) { if (e.key === "ArrowRight") turn(page + 1); if (e.key === "ArrowLeft") turn(page - 1); });
+  function bookScroll() {
+    if (skipScroll) return;
+    var r = stage.getBoundingClientRect(), span = stage.offsetHeight - innerHeight;
+    if (span <= 0) return;
+    var p = Math.max(0, Math.min(.999, -r.top / span));
+    if (r.top > innerHeight * .5 || r.bottom < innerHeight * .5) return;
+    turn(Math.floor(p * (N + 1)), true);
+  }
+  window.addEventListener("scroll", bookScroll, { passive: true });
+  window.__bookDrop = function () { turn(page < N ? page + 1 : 0); };
+  render(-1);
+
+  /* ── Swirls: a scribble draws itself around buttons on hover ── */
+  $$("[data-swirl]").forEach(function (el) {
+    var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("class", "swirl"); s.setAttribute("viewBox", "0 0 200 80"); s.setAttribute("preserveAspectRatio", "none"); s.setAttribute("aria-hidden", "true");
+    s.innerHTML = '<path d="M100 6C40 4 6 20 8 40s46 36 96 34s92-14 90-36S150 6 96 9 26 26 34 44s52 26 90 22 58-16 52-32"/>';
+    el.appendChild(s);
   });
 
-  /* ── Pantone chip follows the cursor over company rows ── */
-  var chip = $("#chip");
-  if (fine) {
-    var chx = 0, chy = 0, ctx2 = 0, cty = 0;
-    $$("[data-chips] .row").forEach(function (r) {
-      r.addEventListener("pointerenter", function () { $(".chip-sw", chip).style.background = r.dataset.chip; $("#chipCode").textContent = r.dataset.code; chip.classList.add("show"); });
-      r.addEventListener("pointerleave", function () { chip.classList.remove("show"); });
-    });
-    window.addEventListener("pointermove", function (e) { ctx2 = e.clientX + 120; cty = e.clientY; });
-    (function cl() { chx += (ctx2 - chx) * 0.15; chy += (cty - chy) * 0.15; chip.style.left = chx + "px"; chip.style.top = chy + "px"; requestAnimationFrame(cl); })();
-  }
+  var lessonIO = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { es[0].target.classList.add("in-view"); lessonIO.disconnect(); } }, { threshold: .4 });
+  lessonIO.observe($(".lesson"));
+
+  setTimeout(function () { var h = $("#playHint"); if (h) h.classList.add("gone"); }, 9000);
 
   /* ── One life: goals + life in weeks ── */
   (function () {
@@ -328,10 +227,10 @@
   setTimeout(function () { $("#fundBar").style.width = Math.min(100, raised / cost * 100) + "%"; }, 400);
 
   /* ── Section switcher (preview only; delete with its markup before launch) ── */
-  var KEY = "ss-hidden-sections", secs = ["intro", "work", "life", "story", "research", "ventures", "learn", "writing"];
+  var KEY = "ss-hidden-sections", secs = ["intro", "featured", "work", "path", "life"];
   var hidden = (new URLSearchParams(location.search).get("hide") || localStorage.getItem(KEY) || "").split(",").filter(Boolean);
   var panel = $("#secPanel"), btn = $("#secBtn"), sl = $("#secList");
-  function apply() { secs.forEach(function (id) { var el = document.getElementById(id); if (el) el.hidden = hidden.indexOf(id) > -1; }); localStorage.setItem(KEY, hidden.join(",")); }
+  function apply() { secs.forEach(function (id) { var el = document.getElementById(id); if (el) el.hidden = hidden.indexOf(id) > -1; }); localStorage.setItem(KEY, hidden.join(",")); if (window.__placeCreatures) window.__placeCreatures(); }
   secs.forEach(function (id) {
     var l = document.createElement("label"), c = document.createElement("input");
     c.type = "checkbox"; c.checked = hidden.indexOf(id) < 0;
@@ -341,5 +240,6 @@
   $("#secAll").addEventListener("click", function () { hidden = []; $$("input", sl).forEach(function (c) { c.checked = true; }); apply(); });
   btn.addEventListener("click", function () { panel.hidden = !panel.hidden; btn.setAttribute("aria-expanded", String(!panel.hidden)); });
   apply();
+  if (window.__placeCreatures) window.__placeCreatures();
   onScroll();
 })();
