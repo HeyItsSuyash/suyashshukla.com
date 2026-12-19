@@ -1,138 +1,531 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Suyash Shukla · #0062AD</title>
-  <meta name="description" content="Suyash Shukla: full-stack engineer, ML practitioner and wannabe polymath. CS @ MMMUT, Data Science @ IIT Madras.">
-  <meta property="og:title" content="Suyash Shukla · #0062AD">
-  <meta property="og:description" content="Full-stack engineer, ML practitioner and wannabe polymath. This site is trying to pay for its own domain.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:creator" content="@HeyItsSuyash">
-  <meta name="theme-color" content="#0062AD">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suyash Shukla · builds stuff, teaches what he learns</title>
+<meta name="description" content="Full-stack engineer, ML researcher, founder and teacher. Projects, research, ventures and lessons by Suyash Shukla.">
+<link rel="canonical" href="https://suyashshukla.com/">
+<meta property="og:title" content="Suyash Shukla">
+<meta property="og:description" content="A jack of all trades, a master of some.">
+<meta property="og:url" content="https://suyashshukla.com/">
+<meta property="og:image" content="https://suyashshukla.com/assets/me.jpg">
+<meta name="theme-color" content="#0062AD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Suyash Shukla", "url": "https://suyashshukla.com/", "jobTitle": "Full-stack engineer", "sameAs": ["https://www.linkedin.com/in/heyitssuyash", "https://github.com/HeyItsSuyash", "https://x.com/HeyItsSuyash", "https://www.instagram.com/heyitssuyash"]}</script>
 </head>
 <body>
+<div id="site" style="background: #FAF0DE; color: #0A0A0A; font-family: 'Bricolage Grotesque', system-ui, sans-serif; min-width: 0">
 
-  <!-- ───────── HERO CARD ───────── -->
-  <header class="stage" id="top" data-bg="#0062AD">
-    <article class="card card--hero" aria-label="Suyash Shukla">
-      <button class="swatch" id="heroSwatch" aria-label="Tap to change my color" style="--c:#0062AD">
-        <div class="eyes">
-          <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
-          <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
-        </div>
-        <span class="hint">tap me</span>
-      </button>
-      <div class="label">
-        <h1 class="hex" id="heroHex">#0062AD</h1>
-        <p class="name">Suyash Shukla</p>
-        <p class="meta" id="heroMood">Full-stack engineer · ML · wannabe polymath</p>
+  <!-- NAV -->
+  <nav style="background: #0062AD; color: #FAF0DE">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+      <a href="#top" style="font-weight: 800; font-size: 24px; letter-spacing: -.02em; text-decoration: none; color: #FAF0DE">suyashshukla.com</a>
+      <div class="mono" style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-size: 13px; letter-spacing: .06em; text-transform: uppercase">
+        <a class="navl" href="#story">Story</a>
+        <a class="navl" href="#work">Work</a>
+        <a class="navl" href="#research">Research</a>
+        <a class="navl" href="#ventures">Ventures</a>
+        <a class="navl" href="#learn">Learn</a>
+        <a class="navl" href="#writing">Writing</a>
+        <a class="ghost" href="#hire" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 1.5px #FAF0DE; font-weight: 600">Hire me</a>
       </div>
-    </article>
-    <a class="scroll-cue" href="#book">open the swatch book ↓</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" style="background: #0062AD; color: #FAF0DE; position: relative; overflow: hidden">
+    <div class="roam" style="left: 2%; top: 3%; animation: roamA 38s ease-in-out infinite"><div class="bob"><span class="cr" data-kind="zap" style="display:inline-block;width:76px;height:76px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span></div></div>
+    <div class="roam" style="left: 86%; top: 84%; animation: roamB 44s ease-in-out infinite"><div class="bob" style="animation-delay: -.3s"><span class="cr" data-kind="pitch" style="display:inline-block;width:70px;height:70px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Pitch, the bold founder creature"><path d="M60 8 C82 8 114 88 110 104 C106 116 14 116 10 104 C6 88 38 8 60 8Z" fill="#E4572E"></path><line x1="44" y1="32" x2="76" y2="38" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round"></line><circle cx="60" cy="58" r="21" fill="#FAF0DE"></circle><circle cx="64" cy="58" r="9" fill="#0A0A0A"></circle><path d="M38 86 Q60 108 82 86 Z" fill="#0A0A0A"></path><circle cx="48" cy="89" r="5" fill="#FAF0DE"></circle><circle cx="60" cy="90" r="5" fill="#FAF0DE"></circle><circle cx="72" cy="89" r="5" fill="#FAF0DE"></circle></svg></span></div></div>
+    <div class="roam" style="left: 90%; top: 4%; animation: roamD 41s ease-in-out infinite"><div class="bob" style="animation-delay: -.2s"><span class="cr" data-kind="nerdle" style="display:inline-block;width:64px;height:64px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Nerdle, the studious creature"><rect x="24" y="16" width="72" height="100" rx="36" fill="#4D91C6"></rect><polygon points="60,2 96,14 60,26 24,14" fill="#0A0A0A"></polygon><line x1="90" y1="14" x2="92" y2="30" stroke="#F2A900" stroke-width="3"></line><rect x="32" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><rect x="64" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><line x1="56" y1="49" x2="64" y2="49" stroke="#0A0A0A" stroke-width="4"></line><circle cx="44" cy="54" r="5" fill="#0A0A0A"></circle><circle cx="76" cy="54" r="5" fill="#0A0A0A"></circle><ellipse cx="60" cy="86" rx="11" ry="12" fill="#0A0A0A"></ellipse><circle cx="55" cy="79" r="4" fill="#FAF0DE"></circle><circle cx="65" cy="79" r="4" fill="#FAF0DE"></circle></svg></span></div></div>
+
+    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px 152px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center; position: relative; z-index: 1">
+      <div style="flex: 1 1 340px; max-width: 420px; position: relative">
+        <div style="background: #FAF0DE; color: #0A0A0A; padding: 18px 18px 24px; box-shadow: 0 30px 60px -24px rgba(0,0,0,.5); position: relative; z-index: 1">
+          <button id="eyecard" aria-label="Change my mood" style="display: block; width: 100%; aspect-ratio: 1 / 1; border: 0; padding: 0; cursor: pointer; background: #0062AD; transition: background-color .4s ease; position: relative">
+            <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 2%">
+              <div style="width: 47%; aspect-ratio: 1 / 1; border-radius: 50%; background: #FAF0DE; position: relative; overflow: hidden">
+                <div style="position: absolute; left: 31%; top: 31%; width: 38%; height: 38%; border-radius: 50%; background: #0A0A0A; transform: translate(14%,-10%);;transition: transform .12s ease-out" data-pupil></div>
+              </div>
+              <div style="width: 47%; aspect-ratio: 1 / 1; border-radius: 50%; background: #FAF0DE; position: relative; overflow: hidden">
+                <div style="position: absolute; left: 31%; top: 31%; width: 38%; height: 38%; border-radius: 50%; background: #0A0A0A; transform: translate(14%,-10%);;transition: transform .12s ease-out" data-pupil></div>
+              </div>
+            </div>
+            <span class="mono" style="position: absolute; right: 12px; bottom: 10px; font-size: 11px; letter-spacing: .1em; color: #FAF0DE">TAP ME</span>
+          </button>
+          <div style="font-weight: 800; font-size: 60px; line-height: 1; letter-spacing: -.03em; margin-top: 18px">Suyash</div>
+          <div style="font-size: 22px; margin-top: 4px">Suyash Shukla</div>
+          <div class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #4A4A4A; margin-top: 8px" id="moodName">Mood · Curious</div>
+        </div>
+        <figure class="tilt" style="position: absolute; right: -64px; bottom: -96px; z-index: 2; margin: 0; width: 136px; background: #FAF0DE; padding: 10px 10px 30px; box-shadow: 0 24px 40px -18px rgba(0,0,0,.6); transform: rotate(7deg)">
+          <img src="assets/me.jpg" alt="Suyash Shukla" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover">
+          <figcaption class="mono" style="position: absolute; left: 10px; bottom: 9px; font-size: 10px; letter-spacing: .08em; color: #0A0A0A">THE HUMAN · IRL</figcaption>
+        </figure>
+      </div>
+
+      <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+        <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6">Full-stack engineer · ML · Founder · Teacher</div>
+        <h1 style="margin: 0; font-weight: 800; font-size: clamp(52px, 7vw, 104px); line-height: .9; letter-spacing: -.04em">A jack of all trades,<br>a master of some.</h1>
+        <p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 560px">CS at MMMUT, Data Science at IIT Madras. A jack of all trades and a master of some, with a GitHub full of shipped and half-shipped things.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a class="solid" href="#work" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; background: #FAF0DE; color: #0A0A0A; font-weight: 600; font-size: 17px; text-decoration: none; transition: background-color .2s ease, color .2s ease">See my work</a>
+          <a class="ghost" href="#hire" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 2px #FAF0DE; font-weight: 600; font-size: 17px; text-decoration: none">Work with me</a>
+        </div>
+        <div class="mono" style="display: flex; flex-wrap: wrap; gap: 10px 32px; padding-top: 22px; border-top: 1px solid rgba(250,240,222,.3); font-size: 13px; letter-spacing: .04em">
+          <span><b style="font-size: 22px; font-weight: 600">35+</b> projects</span>
+          <span><b style="font-size: 22px; font-weight: 600">2</b> papers · <b style="font-size: 22px; font-weight: 600">3</b> chapters</span>
+          <span><b style="font-size: 22px; font-weight: 600">500+</b> users</span>
+          <span><b style="font-size: 22px; font-weight: 600">GATE</b> 2026</span>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <main id="book">
+  <!-- MARQUEE -->
+  <div id="marquee" style="background: #0A0A0A; color: #FAF0DE; overflow: hidden; padding: 18px 0" aria-hidden="true">
+    <div class="marq">
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="bloop" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Bloop, the goofy blue creature"><path d="M60 8 C95 8 112 32 112 64 C112 96 92 114 60 114 C28 114 8 96 8 64 C8 32 25 8 60 8Z" fill="#0062AD"></path><circle cx="40" cy="46" r="17" fill="#FAF0DE"></circle><circle cx="81" cy="42" r="20" fill="#FAF0DE"></circle><circle cx="46" cy="51" r="8" fill="#0A0A0A"></circle><circle cx="74" cy="47" r="9" fill="#0A0A0A"></circle><path d="M32 72 Q60 108 88 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="90" rx="11" ry="5" fill="#E4572E"></ellipse><circle cx="44" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="56" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="68" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="79" cy="75" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Full-stack</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="zap" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Ship it</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="sigma" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Sigma, the systems creature"><circle cx="60" cy="10" r="6" fill="#F2A900"></circle><line x1="60" y1="14" x2="60" y2="22" stroke="#0A0A0A" stroke-width="4"></line><rect x="10" y="20" width="100" height="92" rx="24" fill="#0A0A0A"></rect><circle cx="42" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><circle cx="78" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><line x1="57" y1="54" x2="63" y2="54" stroke="#4D91C6" stroke-width="5"></line><circle cx="45" cy="50" r="6" fill="#0A0A0A"></circle><circle cx="81" cy="50" r="6" fill="#0A0A0A"></circle><path d="M44 82 Q60 100 76 82 Z" fill="#E4572E"></path><circle cx="53" cy="85" r="4" fill="#FAF0DE"></circle><circle cx="67" cy="85" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">LLM research</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="pitch" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Pitch, the bold founder creature"><path d="M60 8 C82 8 114 88 110 104 C106 116 14 116 10 104 C6 88 38 8 60 8Z" fill="#E4572E"></path><line x1="44" y1="32" x2="76" y2="38" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round"></line><circle cx="60" cy="58" r="21" fill="#FAF0DE"></circle><circle cx="64" cy="58" r="9" fill="#0A0A0A"></circle><path d="M38 86 Q60 108 82 86 Z" fill="#0A0A0A"></path><circle cx="48" cy="89" r="5" fill="#FAF0DE"></circle><circle cx="60" cy="90" r="5" fill="#FAF0DE"></circle><circle cx="72" cy="89" r="5" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Founder</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="nerdle" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Nerdle, the studious creature"><rect x="24" y="16" width="72" height="100" rx="36" fill="#4D91C6"></rect><polygon points="60,2 96,14 60,26 24,14" fill="#0A0A0A"></polygon><line x1="90" y1="14" x2="92" y2="30" stroke="#F2A900" stroke-width="3"></line><rect x="32" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><rect x="64" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><line x1="56" y1="49" x2="64" y2="49" stroke="#0A0A0A" stroke-width="4"></line><circle cx="44" cy="54" r="5" fill="#0A0A0A"></circle><circle cx="76" cy="54" r="5" fill="#0A0A0A"></circle><ellipse cx="60" cy="86" rx="11" ry="12" fill="#0A0A0A"></ellipse><circle cx="55" cy="79" r="4" fill="#FAF0DE"></circle><circle cx="65" cy="79" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Teacher</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="murmur" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Murmur, the reflective creature"><path d="M60 30 C100 30 116 56 114 84 C112 108 94 114 60 114 C26 114 8 108 6 84 C4 56 20 30 60 30Z" fill="#00335A"></path><circle cx="40" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="70" r="6" fill="#0A0A0A"></circle><circle cx="80" cy="70" r="6" fill="#0A0A0A"></circle><rect x="24" y="50" width="32" height="15" fill="#00335A"></rect><rect x="64" y="50" width="32" height="15" fill="#00335A"></rect><ellipse cx="60" cy="96" rx="12" ry="9" fill="#E4572E"></ellipse><circle cx="55" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="65" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="98" cy="30" r="5" fill="#B3CFE6"></circle><circle cx="108" cy="18" r="3" fill="#B3CFE6"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Fallible</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="bloop" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Bloop, the goofy blue creature"><path d="M60 8 C95 8 112 32 112 64 C112 96 92 114 60 114 C28 114 8 96 8 64 C8 32 25 8 60 8Z" fill="#0062AD"></path><circle cx="40" cy="46" r="17" fill="#FAF0DE"></circle><circle cx="81" cy="42" r="20" fill="#FAF0DE"></circle><circle cx="46" cy="51" r="8" fill="#0A0A0A"></circle><circle cx="74" cy="47" r="9" fill="#0A0A0A"></circle><path d="M32 72 Q60 108 88 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="90" rx="11" ry="5" fill="#E4572E"></ellipse><circle cx="44" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="56" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="68" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="79" cy="75" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Polymath</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="zap" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">35 projects</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="bloop" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Bloop, the goofy blue creature"><path d="M60 8 C95 8 112 32 112 64 C112 96 92 114 60 114 C28 114 8 96 8 64 C8 32 25 8 60 8Z" fill="#0062AD"></path><circle cx="40" cy="46" r="17" fill="#FAF0DE"></circle><circle cx="81" cy="42" r="20" fill="#FAF0DE"></circle><circle cx="46" cy="51" r="8" fill="#0A0A0A"></circle><circle cx="74" cy="47" r="9" fill="#0A0A0A"></circle><path d="M32 72 Q60 108 88 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="90" rx="11" ry="5" fill="#E4572E"></ellipse><circle cx="44" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="56" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="68" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="79" cy="75" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Full-stack</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="zap" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Ship it</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="sigma" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Sigma, the systems creature"><circle cx="60" cy="10" r="6" fill="#F2A900"></circle><line x1="60" y1="14" x2="60" y2="22" stroke="#0A0A0A" stroke-width="4"></line><rect x="10" y="20" width="100" height="92" rx="24" fill="#0A0A0A"></rect><circle cx="42" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><circle cx="78" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><line x1="57" y1="54" x2="63" y2="54" stroke="#4D91C6" stroke-width="5"></line><circle cx="45" cy="50" r="6" fill="#0A0A0A"></circle><circle cx="81" cy="50" r="6" fill="#0A0A0A"></circle><path d="M44 82 Q60 100 76 82 Z" fill="#E4572E"></path><circle cx="53" cy="85" r="4" fill="#FAF0DE"></circle><circle cx="67" cy="85" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">LLM research</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="pitch" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Pitch, the bold founder creature"><path d="M60 8 C82 8 114 88 110 104 C106 116 14 116 10 104 C6 88 38 8 60 8Z" fill="#E4572E"></path><line x1="44" y1="32" x2="76" y2="38" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round"></line><circle cx="60" cy="58" r="21" fill="#FAF0DE"></circle><circle cx="64" cy="58" r="9" fill="#0A0A0A"></circle><path d="M38 86 Q60 108 82 86 Z" fill="#0A0A0A"></path><circle cx="48" cy="89" r="5" fill="#FAF0DE"></circle><circle cx="60" cy="90" r="5" fill="#FAF0DE"></circle><circle cx="72" cy="89" r="5" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Founder</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="nerdle" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Nerdle, the studious creature"><rect x="24" y="16" width="72" height="100" rx="36" fill="#4D91C6"></rect><polygon points="60,2 96,14 60,26 24,14" fill="#0A0A0A"></polygon><line x1="90" y1="14" x2="92" y2="30" stroke="#F2A900" stroke-width="3"></line><rect x="32" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><rect x="64" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><line x1="56" y1="49" x2="64" y2="49" stroke="#0A0A0A" stroke-width="4"></line><circle cx="44" cy="54" r="5" fill="#0A0A0A"></circle><circle cx="76" cy="54" r="5" fill="#0A0A0A"></circle><ellipse cx="60" cy="86" rx="11" ry="12" fill="#0A0A0A"></ellipse><circle cx="55" cy="79" r="4" fill="#FAF0DE"></circle><circle cx="65" cy="79" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Teacher</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="murmur" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Murmur, the reflective creature"><path d="M60 30 C100 30 116 56 114 84 C112 108 94 114 60 114 C26 114 8 108 6 84 C4 56 20 30 60 30Z" fill="#00335A"></path><circle cx="40" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="70" r="6" fill="#0A0A0A"></circle><circle cx="80" cy="70" r="6" fill="#0A0A0A"></circle><rect x="24" y="50" width="32" height="15" fill="#00335A"></rect><rect x="64" y="50" width="32" height="15" fill="#00335A"></rect><ellipse cx="60" cy="96" rx="12" ry="9" fill="#E4572E"></ellipse><circle cx="55" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="65" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="98" cy="30" r="5" fill="#B3CFE6"></circle><circle cx="108" cy="18" r="3" fill="#B3CFE6"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Fallible</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="bloop" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Bloop, the goofy blue creature"><path d="M60 8 C95 8 112 32 112 64 C112 96 92 114 60 114 C28 114 8 96 8 64 C8 32 25 8 60 8Z" fill="#0062AD"></path><circle cx="40" cy="46" r="17" fill="#FAF0DE"></circle><circle cx="81" cy="42" r="20" fill="#FAF0DE"></circle><circle cx="46" cy="51" r="8" fill="#0A0A0A"></circle><circle cx="74" cy="47" r="9" fill="#0A0A0A"></circle><path d="M32 72 Q60 108 88 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="90" rx="11" ry="5" fill="#E4572E"></ellipse><circle cx="44" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="56" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="68" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="79" cy="75" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">Polymath</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 28px; padding-right: 28px; flex: 0 0 auto">
+          <span class="cr" data-kind="zap" style="display:inline-block;width:40px;height:40px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span>
+          <span class="cond" style="font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; white-space: nowrap">35 projects</span>
+        </div>
+      
+    </div>
+  </div>
 
-    <!-- ───────── ABOUT ───────── -->
-    <section class="stage" data-bg="#F2A900">
-      <article class="card card--wide">
-        <div class="swatch swatch--text" style="--c:#F2A900">
-          <p class="big">A jack of all trades,<br>a master of some.</p>
+  <!-- MY STORY · BINDER -->
+  <section id="story" style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px 40px; display: flex; flex-direction: column; gap: 40px">
+      <div class="reveal" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #00335A">00 · My story</div>
+          <h2 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 8vw, 120px); letter-spacing: -.01em; line-height: .86; text-transform: uppercase">My story,<br>ten pages in.</h2>
         </div>
-        <div class="label">
-          <h2 class="hex">#F2A900</h2>
-          <p class="name">Polymath</p>
-          <p class="meta">/ˈpɒl.i.mæθ/ (noun) A person whose expertise spans many subject areas.</p>
-          <p class="body">That brings trouble in focus, excessive juggling, a Notes app full of things to try,
-            a blog full of drafts and a GitHub full of unfinished projects. I like learning a little about a lot,
-            getting curious about something new every other week, and now and then turning that curiosity into
-            something real. CS at MMMUT, Data Science at IIT Madras, GATE CS 2026 qualified.</p>
+        <div style="display: flex; align-items: flex-end; gap: 14px">
+          <p class="mono" style="margin: 0; max-width: 260px; font-size: 14px; line-height: 1.6; color: #4A4A4A">“Flip slowly. Some pages are messy.” · Murmur</p>
+          <div class="bob"><span class="cr" data-kind="murmur" style="display:inline-block;width:80px;height:80px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Murmur, the reflective creature"><path d="M60 30 C100 30 116 56 114 84 C112 108 94 114 60 114 C26 114 8 108 6 84 C4 56 20 30 60 30Z" fill="#00335A"></path><circle cx="40" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="70" r="6" fill="#0A0A0A"></circle><circle cx="80" cy="70" r="6" fill="#0A0A0A"></circle><rect x="24" y="50" width="32" height="15" fill="#00335A"></rect><rect x="64" y="50" width="32" height="15" fill="#00335A"></rect><ellipse cx="60" cy="96" rx="12" ry="9" fill="#E4572E"></ellipse><circle cx="55" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="65" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="98" cy="30" r="5" fill="#B3CFE6"></circle><circle cx="108" cy="18" r="3" fill="#B3CFE6"></circle></svg></span></div>
         </div>
-      </article>
-    </section>
-
-    <!-- ───────── TIMELINE (fan deck) ───────── -->
-    <section class="stage" data-bg="#1B1B1B">
-      <article class="card card--wide">
-        <div class="swatch swatch--deck" style="--c:#1B1B1B">
-          <div class="deck" id="deck" role="tablist" aria-label="Timeline"></div>
-        </div>
-        <div class="label">
-          <h2 class="hex" id="deckHex">#000000</h2>
-          <p class="name" id="deckTitle">The ‘when’ of things</p>
-          <p class="meta" id="deckWhen">Tap a chip</p>
-          <ul class="body list" id="deckBody"></ul>
-        </div>
-      </article>
-    </section>
-
-    <!-- ───────── PROJECTS ───────── -->
-    <section class="stage stage--grid" data-bg="#E4572E">
-      <h2 class="section-title">Things I made</h2>
-      <div class="grid" id="projects"></div>
-    </section>
-
-    <!-- ───────── DOMAIN FUND ───────── -->
-    <section class="stage" id="fund" data-bg="#2BA84A">
-      <article class="card card--wide">
-        <div class="swatch swatch--fund" style="--c:#2BA84A">
-          <div class="jar" aria-hidden="true">
-            <div class="jar-fill" id="jarFill"></div>
-            <span class="jar-pct" id="jarPct">0%</span>
-          </div>
-        </div>
-        <div class="label">
-          <h2 class="hex">#2BA84A</h2>
-          <p class="name">This site pays for itself</p>
-          <p class="meta"><span id="fundRaised">₹0</span> of <span id="fundGoal">₹1,199</span> for next year's domain · renews <span id="fundDate">Dec 2027</span></p>
-          <div class="bar"><div class="bar-fill" id="barFill"></div></div>
-          <p class="body">Last year I paid for suyashshukla.com myself. This year the site is supposed to earn it.
-            Chip in, adopt a color below, or hire me and fund it the honest way.</p>
-          <div class="actions" id="fundActions"></div>
-          <p class="upi-note" id="upiNote" hidden></p>
-        </div>
-      </article>
-    </section>
-
-    <!-- ───────── ADOPT A COLOR ───────── -->
-    <section class="stage stage--grid" id="adopt" data-bg="#7B2CBF">
-      <h2 class="section-title">Adopt a color</h2>
-      <p class="section-sub">Pick any hex. For <b id="adoptPrice">₹99</b> it gets a permanent card on this wall with your name on it, and every rupee goes to the domain fund.</p>
-      <div class="adopt-form">
-        <input type="color" id="adoptPicker" value="#FF5DA2" aria-label="Pick a color">
-        <input type="text" id="adoptName" placeholder="Your name" maxlength="28" aria-label="Your name">
-        <button class="btn btn--light" id="adoptGo">Adopt it</button>
       </div>
-      <div class="grid grid--small" id="wall"></div>
-    </section>
 
-    <!-- ───────── CONTACT ───────── -->
-    <section class="stage" data-bg="#F7EEDD">
-      <article class="card card--hero card--contact">
-        <div class="swatch" style="--c:#111">
-          <div class="eyes eyes--sleepy">
-            <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
-            <span class="eye"><span class="pupil"></span><span class="lid"></span></span>
+      <div style="background: #E6DCC8; padding: 22px; border-radius: 12px; box-shadow: 0 30px 60px -28px rgba(0,0,0,.45)">
+        <article id="chapter" class="flip" aria-live="polite" style=" transform-origin: left center; border-radius: 9px; min-height: 500px; padding: 40px 48px 44px 96px; box-sizing: border-box; position: relative; display: flex; flex-direction: column; gap: 8px">
+          <div style="position: absolute; left: -10px; top: 14%; display: flex; align-items: center"><div style="width: 24px; height: 8px; background: #E6DCC8"></div><div style="width: 24px; height: 24px; border-radius: 6px; background: #E6DCC8"></div></div>
+          <div style="position: absolute; left: -10px; top: 47%; display: flex; align-items: center"><div style="width: 24px; height: 8px; background: #E6DCC8"></div><div style="width: 24px; height: 24px; border-radius: 6px; background: #E6DCC8"></div></div>
+          <div style="position: absolute; left: -10px; top: 80%; display: flex; align-items: center"><div style="width: 24px; height: 8px; background: #E6DCC8"></div><div style="width: 24px; height: 24px; border-radius: 6px; background: #E6DCC8"></div></div>
+
+          <div class="mono" style="display: flex; justify-content: flex-end; font-weight: 600; font-size: 13px; letter-spacing: .08em; text-transform: uppercase" id="chLabel"></div>
+          <div class="cond" style="font-weight: 800; font-size: clamp(64px, 10.5vw, 168px); line-height: .84; letter-spacing: -.01em; text-transform: uppercase; padding-left: 8%" id="chT1"></div>
+          <div style="display: flex; flex-wrap: wrap-reverse; align-items: flex-end; justify-content: space-between; gap: 24px 40px; flex: 1">
+            <div style="flex: 1 1 260px; max-width: 380px; display: flex; flex-direction: column; gap: 14px; padding-bottom: 8px">
+              <div id="chFacts" style="display:flex;flex-direction:column;gap:14px"></div>
+              <p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5" id="chBody"></p>
+            </div>
+            <div class="cond" style="flex: 0 1 auto; font-weight: 800; font-size: clamp(64px, 10.5vw, 168px); line-height: .84; letter-spacing: -.01em; text-transform: uppercase; text-align: right" id="chT2"></div>
           </div>
-        </div>
-        <div class="label">
-          <h2 class="hex">#111111</h2>
-          <p class="name">Say hi</p>
-          <nav class="links" id="links"></nav>
-          <p class="meta quote">“The woods are lovely, dark and deep, but I have promises to keep.” · Robert Frost</p>
-        </div>
-      </article>
-    </section>
-  </main>
+        </article>
+      </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+        <button class="ghost-ink" id="prevCh" aria-label="Previous chapter" style="min-height: 48px; padding: 0 20px; border: 0; background: transparent; color: #0A0A0A; box-shadow: inset 0 0 0 2px #0A0A0A; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; transition: background-color .2s ease, color .2s ease">← Prev</button>
+        <div id="chTabs" role="tablist" aria-label="Chapters" style="display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; flex: 1 1 400px">
+        </div>
+        <button class="solid" id="nextCh" aria-label="Next chapter" style="min-height: 48px; padding: 0 20px; border: 0; background: #0062AD; color: #FAF0DE; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; transition: background-color .2s ease">Next →</button>
+      </div>
+    </div>
+  </section>
 
-  <script src="config.js"></script>
-  <script src="main.js"></script>
+  <!-- WORK · ZAP · card slider -->
+  <section id="work" tabindex="0" aria-roledescription="carousel" aria-label="Projects" style="position: relative; padding-bottom: 120px; outline: none">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px 0; display: flex; flex-direction: column; gap: 32px">
+      <div class="reveal" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #8A5F00">01 · Work · Tone: energetic</div>
+          <h2 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 8vw, 120px); letter-spacing: -.01em; line-height: .86; text-transform: uppercase">Things<br>that shipped.</h2>
+        </div>
+        <div style="display: flex; align-items: flex-end; gap: 16px">
+          <p class="mono" style="margin: 0; max-width: 300px; font-size: 14px; line-height: 1.6; color: #4A4A4A">“35 shipped. 65 to go. Next one is already open in a tab.” · Zap</p>
+          <div class="bob"><span class="cr" data-kind="zap" style="display:inline-block;width:80px;height:80px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div aria-live="polite" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 8px; overflow: hidden">
+      <div style="display: flex; gap: 24px; width: 100%;  transition: transform .8s cubic-bezier(.7,0,.2,1)" id="workTrack" >
+        
+          <article style="flex: 0 0 90%; box-sizing: border-box; position: relative; background: #0062AD; color: #FAF0DE; padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center;  transition: opacity .6s ease" data-slide>
+            <div class="peek" style="position: absolute; left: 48px; top: -46px; width: 72px; height: 46px; overflow: hidden; pointer-events: none"><span class="cr" data-kind="nerdle" style="display:inline-block;width:72px;height:72px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Nerdle, the studious creature"><rect x="24" y="16" width="72" height="100" rx="36" fill="#4D91C6"></rect><polygon points="60,2 96,14 60,26 24,14" fill="#0A0A0A"></polygon><line x1="90" y1="14" x2="92" y2="30" stroke="#F2A900" stroke-width="3"></line><rect x="32" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><rect x="64" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><line x1="56" y1="49" x2="64" y2="49" stroke="#0A0A0A" stroke-width="4"></line><circle cx="44" cy="54" r="5" fill="#0A0A0A"></circle><circle cx="76" cy="54" r="5" fill="#0A0A0A"></circle><ellipse cx="60" cy="86" rx="11" ry="12" fill="#0A0A0A"></ellipse><circle cx="55" cy="79" r="4" fill="#FAF0DE"></circle><circle cx="65" cy="79" r="4" fill="#FAF0DE"></circle></svg></span></div>
+            <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+              <div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .8">01 · React · FastAPI · MongoDB · GCP</div>
+              <h3 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 6vw, 92px); line-height: .86; text-transform: uppercase">Prayukti vLAB</h3>
+              <p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 420px">A virtual laboratory for colleges that can’t afford equipment for every student.</p>
+              <div style="display: flex; align-items: baseline; gap: 12px; padding-top: 8px">
+                <span class="mono" style="font-size: 40px; font-weight: 600; line-height: 1">400+</span>
+                <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; max-width: 220px">Students run lab experiments on it</span>
+              </div>
+              <div><a class="ghost" href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: transparent; box-shadow: inset 0 0 0 2px currentColor; font-weight: 600; text-decoration: none; transition: background-color .2s ease, color .2s ease">Case study →</a></div>
+            </div>
+            <div class="shot" style="flex: 1 1 400px; min-width: 0; background: #FAF0DE; padding: 10px; box-shadow: 0 30px 50px -24px rgba(0,0,0,.55); transform: rotate(2deg)">
+              <div style="display: flex; gap: 6px; padding: 2px 2px 10px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E4572E"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2A900"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #4D91C6"></span></div>
+              <img src="assets/prayukti.jpg" alt="Prayukti vLAB screenshot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top">
+            </div>
+          </article>
+        
+          <article style="flex: 0 0 90%; box-sizing: border-box; position: relative; background: #F2A900; color: #0A0A0A; padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center;  transition: opacity .6s ease" data-slide>
+            <div class="peek" style="position: absolute; left: 48px; top: -46px; width: 72px; height: 46px; overflow: hidden; pointer-events: none"><span class="cr" data-kind="zap" style="display:inline-block;width:72px;height:72px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span></div>
+            <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+              <div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .8">02 · Next.js · Node · MongoDB · Socket.IO</div>
+              <h3 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 6vw, 92px); line-height: .86; text-transform: uppercase">EarnBuddy</h3>
+              <p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 420px">A platform where founders and freelancers find collaborators.</p>
+              <div style="display: flex; align-items: baseline; gap: 12px; padding-top: 8px">
+                <span class="mono" style="font-size: 40px; font-weight: 600; line-height: 1">500+</span>
+                <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; max-width: 220px">Registered users · sole engineer, 7 months</span>
+              </div>
+              <div><a class="ghost-ink" href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: transparent; box-shadow: inset 0 0 0 2px currentColor; font-weight: 600; text-decoration: none; transition: background-color .2s ease, color .2s ease">Case study →</a></div>
+            </div>
+            <div class="shot" style="flex: 1 1 400px; min-width: 0; background: #FAF0DE; padding: 10px; box-shadow: 0 30px 50px -24px rgba(0,0,0,.55); transform: rotate(-2deg)">
+              <div style="display: flex; gap: 6px; padding: 2px 2px 10px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E4572E"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2A900"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #4D91C6"></span></div>
+              <img src="assets/earnbuddy.jpg" alt="EarnBuddy screenshot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top">
+            </div>
+          </article>
+        
+          <article style="flex: 0 0 90%; box-sizing: border-box; position: relative; background: #0A0A0A; color: #FAF0DE; padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center;  transition: opacity .6s ease" data-slide>
+            <div class="peek" style="position: absolute; left: 48px; top: -46px; width: 72px; height: 46px; overflow: hidden; pointer-events: none"><span class="cr" data-kind="sigma" style="display:inline-block;width:72px;height:72px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Sigma, the systems creature"><circle cx="60" cy="10" r="6" fill="#F2A900"></circle><line x1="60" y1="14" x2="60" y2="22" stroke="#0A0A0A" stroke-width="4"></line><rect x="10" y="20" width="100" height="92" rx="24" fill="#0A0A0A"></rect><circle cx="42" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><circle cx="78" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><line x1="57" y1="54" x2="63" y2="54" stroke="#4D91C6" stroke-width="5"></line><circle cx="45" cy="50" r="6" fill="#0A0A0A"></circle><circle cx="81" cy="50" r="6" fill="#0A0A0A"></circle><path d="M44 82 Q60 100 76 82 Z" fill="#E4572E"></path><circle cx="53" cy="85" r="4" fill="#FAF0DE"></circle><circle cx="67" cy="85" r="4" fill="#FAF0DE"></circle></svg></span></div>
+            <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+              <div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .8">03 · LangGraph · FastAPI · PostgreSQL</div>
+              <h3 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 6vw, 92px); line-height: .86; text-transform: uppercase">GenWin</h3>
+              <p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 420px">Agentic AI pipelines with strict, validated outputs.</p>
+              <div style="display: flex; align-items: baseline; gap: 12px; padding-top: 8px">
+                <span class="mono" style="font-size: 40px; font-weight: 600; line-height: 1">DAG</span>
+                <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; max-width: 220px">Multi-agent workflows</span>
+              </div>
+              <div><a class="ghost" href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: transparent; box-shadow: inset 0 0 0 2px currentColor; font-weight: 600; text-decoration: none; transition: background-color .2s ease, color .2s ease">Case study →</a></div>
+            </div>
+            <div class="shot" style="flex: 1 1 400px; min-width: 0; background: #FAF0DE; padding: 10px; box-shadow: 0 30px 50px -24px rgba(0,0,0,.55); transform: rotate(2deg)">
+              <div style="display: flex; gap: 6px; padding: 2px 2px 10px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E4572E"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2A900"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #4D91C6"></span></div>
+              <img src="assets/genwin.jpg" alt="GenWin screenshot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top">
+            </div>
+          </article>
+        
+          <article style="flex: 0 0 90%; box-sizing: border-box; position: relative; background: #E4572E; color: #0A0A0A; padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center;  transition: opacity .6s ease" data-slide>
+            <div class="peek" style="position: absolute; left: 48px; top: -46px; width: 72px; height: 46px; overflow: hidden; pointer-events: none"><span class="cr" data-kind="pitch" style="display:inline-block;width:72px;height:72px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Pitch, the bold founder creature"><path d="M60 8 C82 8 114 88 110 104 C106 116 14 116 10 104 C6 88 38 8 60 8Z" fill="#E4572E"></path><line x1="44" y1="32" x2="76" y2="38" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round"></line><circle cx="60" cy="58" r="21" fill="#FAF0DE"></circle><circle cx="64" cy="58" r="9" fill="#0A0A0A"></circle><path d="M38 86 Q60 108 82 86 Z" fill="#0A0A0A"></path><circle cx="48" cy="89" r="5" fill="#FAF0DE"></circle><circle cx="60" cy="90" r="5" fill="#FAF0DE"></circle><circle cx="72" cy="89" r="5" fill="#FAF0DE"></circle></svg></span></div>
+            <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+              <div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .8">04 · Node · GCP · Twilio · Redis</div>
+              <h3 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 6vw, 92px); line-height: .86; text-transform: uppercase">Caller.work</h3>
+              <p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 420px">An event-driven calling backend with queues, retries and tracing.</p>
+              <div style="display: flex; align-items: baseline; gap: 12px; padding-top: 8px">
+                <span class="mono" style="font-size: 40px; font-weight: 600; line-height: 1">Pub/Sub</span>
+                <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; max-width: 220px">Event-driven, idempotent queues</span>
+              </div>
+              <div><a class="ghost-ink" href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: transparent; box-shadow: inset 0 0 0 2px currentColor; font-weight: 600; text-decoration: none; transition: background-color .2s ease, color .2s ease">Case study →</a></div>
+            </div>
+            <div class="shot" style="flex: 1 1 400px; min-width: 0; background: #FAF0DE; padding: 10px; box-shadow: 0 30px 50px -24px rgba(0,0,0,.55); transform: rotate(-2deg)">
+              <div style="display: flex; gap: 6px; padding: 2px 2px 10px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E4572E"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2A900"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #4D91C6"></span></div>
+              <img src="assets/caller.jpg" alt="Caller.work screenshot" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top">
+            </div>
+          </article>
+        
+      </div>
+    </div>
+
+    <div style="max-width: 1240px; margin: 0 auto; padding: 28px 24px 0; display: flex; align-items: center; gap: 24px">
+      <span class="mono" style="font-size: 14px; font-weight: 600; min-width: 64px" id="workCount">01 / 04</span>
+      <div style="flex: 1; height: 4px; background: rgba(10,10,10,.15); position: relative">
+        <div style="position: absolute; left: 0; top: 0; bottom: 0; width: 25%; background: #0A0A0A; transition: width .55s cubic-bezier(.7,0,.2,1)" id="workBar" ></div>
+      </div>
+      <button class="ghost-ink" id="prevWork" aria-label="Previous project" style="width: 64px; height: 64px; border: 0; background: transparent; color: #0A0A0A; box-shadow: inset 0 0 0 2px #0A0A0A; font-size: 24px; cursor: pointer; transition: background-color .2s ease, color .2s ease">←</button>
+      <button class="solid" id="nextWork" aria-label="Next project" style="width: 64px; height: 64px; border: 0; background: #0062AD; color: #FAF0DE; font-size: 24px; cursor: pointer; transition: background-color .2s ease">→</button>
+    </div>
+  </section>
+  <!-- RESEARCH · SIGMA -->
+  <section id="research" style="background: #0A0A0A; color: #FAF0DE; position: relative; overflow: hidden">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px 24px; position: relative; z-index: 1">
+      <div class="mono" style="grid-column: 1 / -1; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #4D91C6">02 · Research &amp; systems · Tone: intelligent</div>
+      <h2 class="cond reveal" style="grid-column: 1 / span 9; margin: 0; font-weight: 800; font-size: clamp(56px, 7.2vw, 108px); line-height: .86; text-transform: uppercase">Bias detection and mitigation in large language models</h2>
+      <div style="grid-column: 10 / span 3; align-self: end; justify-self: end"><div class="bob"><span class="cr" data-kind="sigma" style="display:inline-block;width:150px;height:150px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Sigma, the systems creature"><circle cx="60" cy="10" r="6" fill="#F2A900"></circle><line x1="60" y1="14" x2="60" y2="22" stroke="#0A0A0A" stroke-width="4"></line><rect x="10" y="20" width="100" height="92" rx="24" fill="#0A0A0A"></rect><circle cx="42" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><circle cx="78" cy="54" r="15" fill="#FAF0DE" stroke="#4D91C6" stroke-width="5"></circle><line x1="57" y1="54" x2="63" y2="54" stroke="#4D91C6" stroke-width="5"></line><circle cx="45" cy="50" r="6" fill="#0A0A0A"></circle><circle cx="81" cy="50" r="6" fill="#0A0A0A"></circle><path d="M44 82 Q60 100 76 82 Z" fill="#E4572E"></path><circle cx="53" cy="85" r="4" fill="#FAF0DE"></circle><circle cx="67" cy="85" r="4" fill="#FAF0DE"></circle></svg></span></div></div>
+      <p style="grid-column: 1 / span 6; margin: 0; font-size: 20px; line-height: 1.6">Published by Taylor &amp; Francis (CRC Press), 2025. It measures demographic gaps in LLM outputs and corrects them at inference time with counterfactual logit adjustment.</p>
+      <div style="grid-column: 8 / span 5; display: flex; flex-direction: column">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(250,240,222,.25)"><span class="mono" style="font-size: 12px; color: #B3CFE6">PAPERS + BOOK CHAPTERS</span><span class="mono" style="font-size: 32px; font-weight: 600">2 + 3</span></div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(250,240,222,.25)"><span class="mono" style="font-size: 12px; color: #B3CFE6">GATE 2026 · CS &amp; IT</span><span class="mono" style="font-size: 32px; font-weight: 600">Qualified</span></div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(250,240,222,.25); border-bottom: 1px solid rgba(250,240,222,.25)"><span class="mono" style="font-size: 12px; color: #B3CFE6">CGPA · IIT MADRAS BS</span><span class="mono" style="font-size: 32px; font-weight: 600">8.4</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENTURES · PITCH · hover rows -->
+  <section id="ventures" style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 40px">
+      <div class="reveal" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #B23A17">03 · Ventures · Tone: bold</div>
+          <h2 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 8vw, 120px); letter-spacing: -.01em; line-height: .86; text-transform: uppercase">Companies<br>I started.</h2>
+        </div>
+        <p class="mono" style="margin: 0; max-width: 360px; font-size: 14px; line-height: 1.6; color: #4A4A4A">“Five businesses got their software from us this year. Yours next?” · Pitch</p>
+      </div>
+      <div style="border-top: 2px solid #0A0A0A">
+        
+          <a class="row" href="#ventures" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 4fr) 120px; gap: 24px; align-items: center; padding: 28px 16px; border-bottom: 1px solid rgba(10,10,10,.2); text-decoration: none; position: relative; overflow: hidden">
+            <span class="mono" style="font-size: 13px">01</span>
+            <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+              <span class="cond" style="font-weight: 800; font-size: clamp(40px, 4.4vw, 64px); line-height: .9; text-transform: uppercase">Need Help Building?</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .75">Technical co-founder · 2026 · now</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">Software for small businesses. 5+ clients, a team of 3 interns, SocialGenie and SousChef on the way.</span>
+            <span class="rp" style="justify-self: end; align-self: end; margin-bottom: -28px"><span class="cr" data-kind="pitch" style="display:inline-block;width:96px;height:96px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Pitch, the bold founder creature"><path d="M60 8 C82 8 114 88 110 104 C106 116 14 116 10 104 C6 88 38 8 60 8Z" fill="#E4572E"></path><line x1="44" y1="32" x2="76" y2="38" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round"></line><circle cx="60" cy="58" r="21" fill="#FAF0DE"></circle><circle cx="64" cy="58" r="9" fill="#0A0A0A"></circle><path d="M38 86 Q60 108 82 86 Z" fill="#0A0A0A"></path><circle cx="48" cy="89" r="5" fill="#FAF0DE"></circle><circle cx="60" cy="90" r="5" fill="#FAF0DE"></circle><circle cx="72" cy="89" r="5" fill="#FAF0DE"></circle></svg></span></span>
+          </a>
+        
+          <a class="row" href="#ventures" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 4fr) 120px; gap: 24px; align-items: center; padding: 28px 16px; border-bottom: 1px solid rgba(10,10,10,.2); text-decoration: none; position: relative; overflow: hidden">
+            <span class="mono" style="font-size: 13px">02</span>
+            <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+              <span class="cond" style="font-weight: 800; font-size: clamp(40px, 4.4vw, 64px); line-height: .9; text-transform: uppercase">Laterally Inverted</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .75">Founder · 2024 · now</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">Started as resume projects, accidentally became a hacker house. 12.7k LinkedIn searches, still unexplained.</span>
+            <span class="rp" style="justify-self: end; align-self: end; margin-bottom: -28px"><span class="cr" data-kind="bloop" style="display:inline-block;width:96px;height:96px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Bloop, the goofy blue creature"><path d="M60 8 C95 8 112 32 112 64 C112 96 92 114 60 114 C28 114 8 96 8 64 C8 32 25 8 60 8Z" fill="#0062AD"></path><circle cx="40" cy="46" r="17" fill="#FAF0DE"></circle><circle cx="81" cy="42" r="20" fill="#FAF0DE"></circle><circle cx="46" cy="51" r="8" fill="#0A0A0A"></circle><circle cx="74" cy="47" r="9" fill="#0A0A0A"></circle><path d="M32 72 Q60 108 88 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="90" rx="11" ry="5" fill="#E4572E"></ellipse><circle cx="44" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="56" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="68" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="79" cy="75" r="4" fill="#FAF0DE"></circle></svg></span></span>
+          </a>
+        
+          <a class="row" href="#ventures" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 4fr) 120px; gap: 24px; align-items: center; padding: 28px 16px; border-bottom: 1px solid rgba(10,10,10,.2); text-decoration: none; position: relative; overflow: hidden">
+            <span class="mono" style="font-size: 13px">03</span>
+            <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+              <span class="cond" style="font-weight: 800; font-size: clamp(40px, 4.4vw, 64px); line-height: .9; text-transform: uppercase">The Uncertain Engineer</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .75">Co-founder, professional yapper · 2026 · now</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">Honest lessons and resources for students who are figuring it out too.</span>
+            <span class="rp" style="justify-self: end; align-self: end; margin-bottom: -28px"><span class="cr" data-kind="nerdle" style="display:inline-block;width:96px;height:96px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Nerdle, the studious creature"><rect x="24" y="16" width="72" height="100" rx="36" fill="#4D91C6"></rect><polygon points="60,2 96,14 60,26 24,14" fill="#0A0A0A"></polygon><line x1="90" y1="14" x2="92" y2="30" stroke="#F2A900" stroke-width="3"></line><rect x="32" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><rect x="64" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><line x1="56" y1="49" x2="64" y2="49" stroke="#0A0A0A" stroke-width="4"></line><circle cx="44" cy="54" r="5" fill="#0A0A0A"></circle><circle cx="76" cy="54" r="5" fill="#0A0A0A"></circle><ellipse cx="60" cy="86" rx="11" ry="12" fill="#0A0A0A"></ellipse><circle cx="55" cy="79" r="4" fill="#FAF0DE"></circle><circle cx="65" cy="79" r="4" fill="#FAF0DE"></circle></svg></span></span>
+          </a>
+        
+          <a class="row" href="#ventures" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 4fr) 120px; gap: 24px; align-items: center; padding: 28px 16px; border-bottom: 1px solid rgba(10,10,10,.2); text-decoration: none; position: relative; overflow: hidden">
+            <span class="mono" style="font-size: 13px">04</span>
+            <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+              <span class="cond" style="font-weight: 800; font-size: clamp(40px, 4.4vw, 64px); line-height: .9; text-transform: uppercase">EarnBuddy.io</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .75">CTO · 2025 · 2026</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">Built and ran the whole stack, from auth to deploys, while talking to users every week.</span>
+            <span class="rp" style="justify-self: end; align-self: end; margin-bottom: -28px"><span class="cr" data-kind="zap" style="display:inline-block;width:96px;height:96px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Zap, the energetic builder creature"><line x1="60" y1="22" x2="66" y2="6" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="67" cy="6" r="6" fill="#E4572E"></circle><ellipse cx="60" cy="68" rx="52" ry="46" fill="#F2A900"></ellipse><line x1="30" y1="34" x2="46" y2="30" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><line x1="74" y1="30" x2="90" y2="34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"></line><circle cx="40" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="52" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="52" r="7" fill="#0A0A0A"></circle><circle cx="80" cy="52" r="7" fill="#0A0A0A"></circle><path d="M26 72 Q60 118 94 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="96" rx="14" ry="6" fill="#E4572E"></ellipse><circle cx="37" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="49" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="61" cy="79" r="5" fill="#FAF0DE"></circle><circle cx="73" cy="78" r="5" fill="#FAF0DE"></circle><circle cx="84" cy="76" r="4" fill="#FAF0DE"></circle></svg></span></span>
+          </a>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARN · NERDLE · notebook -->
+  <section id="learn" style="background: #DCEAF5; position: relative; overflow: hidden">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 40px">
+      <div class="reveal" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #00335A">04 · Learn · Tone: studious</div>
+          <h2 class="cond" style="margin: 0; font-weight: 800; font-size: clamp(56px, 8vw, 120px); letter-spacing: -.01em; line-height: .86; text-transform: uppercase">Back to<br>school.</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 520px">Everything I teach lives here first. Every lesson starts free; go deeper when it's worth it to you.</p>
+        </div>
+        <div class="bob"><span class="cr" data-kind="nerdle" style="display:inline-block;width:140px;height:140px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Nerdle, the studious creature"><rect x="24" y="16" width="72" height="100" rx="36" fill="#4D91C6"></rect><polygon points="60,2 96,14 60,26 24,14" fill="#0A0A0A"></polygon><line x1="90" y1="14" x2="92" y2="30" stroke="#F2A900" stroke-width="3"></line><rect x="32" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><rect x="64" y="40" width="24" height="20" rx="6" fill="#FAF0DE" stroke="#0A0A0A" stroke-width="4"></rect><line x1="56" y1="49" x2="64" y2="49" stroke="#0A0A0A" stroke-width="4"></line><circle cx="44" cy="54" r="5" fill="#0A0A0A"></circle><circle cx="76" cy="54" r="5" fill="#0A0A0A"></circle><ellipse cx="60" cy="86" rx="11" ry="12" fill="#0A0A0A"></ellipse><circle cx="55" cy="79" r="4" fill="#FAF0DE"></circle><circle cx="65" cy="79" r="4" fill="#FAF0DE"></circle></svg></span></div>
+      </div>
+      <div style="background: #FAF0DE; background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 39px, rgba(0,98,173,.18) 39px, rgba(0,98,173,.18) 40px); box-shadow: inset 72px 0 0 #FAF0DE, inset 73px 0 0 #E4572E; padding: 8px 0">
+        
+          <div class="lrow" style="display: grid; grid-template-columns: 72px minmax(0, 4fr) minmax(0, 5fr) auto; gap: 24px; align-items: center; padding: 28px 28px 28px 0; border-bottom: 1px solid rgba(0,98,173,.25); transition: background-color .2s ease">
+            <span class="mono" style="text-align: center; font-size: 13px; color: #E4572E; font-weight: 600">01</span>
+            <span style="display: flex; flex-direction: column; gap: 6px">
+              <span style="font-weight: 800; font-size: 30px; letter-spacing: -.02em; line-height: 1.05">Full-stack from zero</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #4A4A4A">Track · 8 lessons</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">From your first HTML page to a deployed Next.js app, the way I wish someone taught me.</span>
+            <span style="display: flex; align-items: center; gap: 16px">
+              <span class="mono" style="font-size: 14px; font-weight: 600; white-space: nowrap">₹[YOUR PRICE]</span>
+              <a class="ghost-ink" href="#learn" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: transparent; box-shadow: inset 0 0 0 2px #0A0A0A; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color .2s ease, color .2s ease">Start free</a>
+            </span>
+          </div>
+        
+          <div class="lrow" style="display: grid; grid-template-columns: 72px minmax(0, 4fr) minmax(0, 5fr) auto; gap: 24px; align-items: center; padding: 28px 28px 28px 0; border-bottom: 1px solid rgba(0,98,173,.25); transition: background-color .2s ease">
+            <span class="mono" style="text-align: center; font-size: 13px; color: #E4572E; font-weight: 600">02</span>
+            <span style="display: flex; flex-direction: column; gap: 6px">
+              <span style="font-weight: 800; font-size: 30px; letter-spacing: -.02em; line-height: 1.05">GATE CS while working</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #4A4A4A">Track · 6 lessons</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">The timetable, the resources and the mistakes from qualifying in 2026.</span>
+            <span style="display: flex; align-items: center; gap: 16px">
+              <span class="mono" style="font-size: 14px; font-weight: 600; white-space: nowrap">₹[YOUR PRICE]</span>
+              <a class="ghost-ink" href="#learn" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: transparent; box-shadow: inset 0 0 0 2px #0A0A0A; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color .2s ease, color .2s ease">Start free</a>
+            </span>
+          </div>
+        
+          <div class="lrow" style="display: grid; grid-template-columns: 72px minmax(0, 4fr) minmax(0, 5fr) auto; gap: 24px; align-items: center; padding: 28px 28px 28px 0; border-bottom: 1px solid rgba(0,98,173,.25); transition: background-color .2s ease">
+            <span class="mono" style="text-align: center; font-size: 13px; color: #E4572E; font-weight: 600">03</span>
+            <span style="display: flex; flex-direction: column; gap: 6px">
+              <span style="font-weight: 800; font-size: 30px; letter-spacing: -.02em; line-height: 1.05">Your first research paper</span>
+              <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #4A4A4A">Track · 5 lessons</span>
+            </span>
+            <span style="font-size: 17px; line-height: 1.5">Topic, method, writing and submission, from someone who published as an undergrad.</span>
+            <span style="display: flex; align-items: center; gap: 16px">
+              <span class="mono" style="font-size: 14px; font-weight: 600; white-space: nowrap">₹[YOUR PRICE]</span>
+              <a class="ghost-ink" href="#learn" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: transparent; box-shadow: inset 0 0 0 2px #0A0A0A; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color .2s ease, color .2s ease">Start free</a>
+            </span>
+          </div>
+        
+      </div>
+      <p class="mono" style="margin: 0; font-size: 12px; color: #00335A">Sample tracks. Your real "back to school" list replaces these.</p>
+    </div>
+  </section>
+
+  <!-- WRITING · MURMUR · photo -->
+  <section id="writing" style="position: relative; overflow: hidden; color: #FAF0DE; background: #00141F">
+    <img src="assets/sky.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,20,31,.92) 0%, rgba(0,51,90,.6) 55%, rgba(0,51,90,.15) 100%)"></div>
+    <div style="max-width: 1240px; margin: 0 auto; padding: 136px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-end; position: relative; z-index: 1">
+      <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+        <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6">05 · Writing &amp; Wayback · Tone: reflective</div>
+        <h2 class="cond reveal" style="margin: 0; font-weight: 800; font-size: clamp(64px, 9vw, 136px); line-height: .84; text-transform: uppercase">The fallible<br>journey.</h2>
+        <p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 520px">Before this was a portfolio, it was a blog about failing. “Success gives heights to a character, but failure gives depth.” The posts are back, and so is every version of this site.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+          <a class="ghost" href="#writing" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 2px #FAF0DE; font-weight: 600; text-decoration: none">Read the blog</a>
+          <a class="ghost" href="#writing" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 2px #FAF0DE; font-weight: 600; text-decoration: none">Open the Wayback</a>
+        </div>
+      </div>
+      <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 0">
+        <div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding-bottom: 12px; color: #B3CFE6">Every version of this site</div>
+        <div class="mono" style="display: flex; justify-content: space-between; padding: 14px 0; border-top: 1px solid rgba(250,240,222,.3); font-size: 14px"><span>v1 · The Fallible Journey (Blogger)</span><span style="color: #B3CFE6">archived</span></div>
+        <div class="mono" style="display: flex; justify-content: space-between; padding: 14px 0; border-top: 1px solid rgba(250,240,222,.3); font-size: 14px"><span>v2 · GitHub README</span><span style="color: #B3CFE6">github</span></div>
+        <div class="mono" style="display: flex; justify-content: space-between; padding: 14px 0; border-top: 1px solid rgba(250,240,222,.3); font-size: 14px"><span>v3 · Next.js portfolio</span><span style="color: #B3CFE6">2026</span></div>
+        <div class="mono" style="display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-top: 1px solid rgba(250,240,222,.3); border-bottom: 1px solid rgba(250,240,222,.3); font-size: 14px; color: #F2A900"><span>v4 · Goofy Blue · you are here</span><span style="display: flex; align-items: center; gap: 10px">2027 <span class="cr" data-kind="murmur" style="display:inline-block;width:36px;height:36px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Murmur, the reflective creature"><path d="M60 30 C100 30 116 56 114 84 C112 108 94 114 60 114 C26 114 8 108 6 84 C4 56 20 30 60 30Z" fill="#00335A"></path><circle cx="40" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="80" cy="66" r="14" fill="#FAF0DE"></circle><circle cx="40" cy="70" r="6" fill="#0A0A0A"></circle><circle cx="80" cy="70" r="6" fill="#0A0A0A"></circle><rect x="24" y="50" width="32" height="15" fill="#00335A"></rect><rect x="64" y="50" width="32" height="15" fill="#00335A"></rect><ellipse cx="60" cy="96" rx="12" ry="9" fill="#E4572E"></ellipse><circle cx="55" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="65" cy="90" r="3.5" fill="#FAF0DE"></circle><circle cx="98" cy="30" r="5" fill="#B3CFE6"></circle><circle cx="108" cy="18" r="3" fill="#B3CFE6"></circle></svg></span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIRE · BLOOP -->
+  <footer id="hire" style="background: #0062AD; color: #FAF0DE; position: relative; overflow: hidden">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px 48px; display: flex; flex-direction: column; gap: 56px; position: relative; z-index: 1">
+      <div style="display: flex; flex-direction: column; gap: 14px; position: relative">
+        <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6">06 · Work with me · Tone: goofy, but on time</div>
+        <h2 class="cond reveal" style="margin: 0; font-weight: 800; font-size: clamp(80px, 13vw, 200px); line-height: .82; text-transform: uppercase">Let's build<br>something.</h2>
+        <div class="bob" style="position: absolute; right: 0; bottom: 0"><span class="cr" data-kind="bloop" style="display:inline-block;width:160px;height:160px;line-height:0"><svg viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="Bloop, the goofy blue creature"><path d="M60 8 C95 8 112 32 112 64 C112 96 92 114 60 114 C28 114 8 96 8 64 C8 32 25 8 60 8Z" fill="#0062AD"></path><circle cx="40" cy="46" r="17" fill="#FAF0DE"></circle><circle cx="81" cy="42" r="20" fill="#FAF0DE"></circle><circle cx="46" cy="51" r="8" fill="#0A0A0A"></circle><circle cx="74" cy="47" r="9" fill="#0A0A0A"></circle><path d="M32 72 Q60 108 88 72 Z" fill="#0A0A0A"></path><ellipse cx="60" cy="90" rx="11" ry="5" fill="#E4572E"></ellipse><circle cx="44" cy="76" r="5" fill="#FAF0DE"></circle><circle cx="56" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="68" cy="77" r="5" fill="#FAF0DE"></circle><circle cx="79" cy="75" r="4" fill="#FAF0DE"></circle></svg></span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border-top: 2px solid #FAF0DE">
+        
+          <div style="padding: 28px 28px 32px 0; display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid rgba(250,240,222,.3)">
+            <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #B3CFE6">Full-time · internship</span>
+            <span style="font-weight: 800; font-size: 32px; letter-spacing: -.02em; line-height: 1">Hire me</span>
+            <span style="font-size: 17px; line-height: 1.5; max-width: 320px">Full-stack and applied AI roles. Next.js, FastAPI, PostgreSQL, LangGraph.</span>
+            <span class="mono" style="font-size: 14px; font-weight: 600">Salary · let’s talk</span>
+            <span><a class="ghost" href="mailto:yolo@suyashshukla.com" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 2px #FAF0DE; font-weight: 600; text-decoration: none">Let’s talk</a></span>
+          </div>
+        
+          <div style="padding: 28px 28px 32px 0; display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid rgba(250,240,222,.3)">
+            <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #B3CFE6">Freelance project</span>
+            <span style="font-weight: 800; font-size: 32px; letter-spacing: -.02em; line-height: 1">Build with NHB</span>
+            <span style="font-size: 17px; line-height: 1.5; max-width: 320px">Websites, automations and AI tools for small businesses.</span>
+            <span class="mono" style="font-size: 14px; font-weight: 600">From ₹[YOUR PRICE]</span>
+            <span><a class="ghost" href="mailto:yolo@suyashshukla.com" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 2px #FAF0DE; font-weight: 600; text-decoration: none">Start a project</a></span>
+          </div>
+        
+          <div style="padding: 28px 28px 32px 0; display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid rgba(250,240,222,.3)">
+            <span class="mono" style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #B3CFE6">30 minutes</span>
+            <span style="font-weight: 800; font-size: 32px; letter-spacing: -.02em; line-height: 1">1:1 call</span>
+            <span style="font-size: 17px; line-height: 1.5; max-width: 320px">Career, college, project or portfolio review.</span>
+            <span class="mono" style="font-size: 14px; font-weight: 600">₹[YOUR PRICE]</span>
+            <span><a class="ghost" href="mailto:yolo@suyashshukla.com" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; background: transparent; color: #FAF0DE; box-shadow: inset 0 0 0 2px #FAF0DE; font-weight: 600; text-decoration: none">Book a call</a></span>
+          </div>
+        
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; justify-content: space-between; align-items: center">
+        <div style="display: flex; flex-direction: column; gap: 8px; min-width: 280px">
+          <div id="fundText" class="mono" style="font-size: 12px; letter-spacing: .06em">THIS SITE PAYS FOR ITS OWN DOMAIN · ₹0 OF ₹1,199</div>
+          <div style="height: 8px; background: rgba(250,240,222,.25)"><div id="fundBar" style="width: 4%; height: 100%; background: #F2A900; transition: width .6s ease"></div></div>
+        </div>
+        <div class="mono" style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em">
+          <a class="navl" href="https://www.linkedin.com/in/heyitssuyash">LinkedIn</a>
+          <a class="navl" href="https://github.com/HeyItsSuyash">GitHub</a>
+          <a class="navl" href="https://x.com/HeyItsSuyash">X</a>
+          <a class="navl" href="mailto:yolo@suyashshukla.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- Section switcher: preview only. Delete this block and its JS when the layout is final. -->
+<div id="secPanel" class="sec-panel" hidden>
+  <div class="mono sec-head">Sections</div>
+  <div id="secList"></div>
+  <button id="secAll" class="mono sec-reset" type="button">Show all</button>
+</div>
+<button id="secBtn" class="mono sec-btn" type="button" aria-expanded="false" aria-controls="secPanel">Sections</button>
+
+<script src="config.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
