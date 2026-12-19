@@ -207,8 +207,52 @@
   showWork(0);
   window.addEventListener("resize", function () { showWork(pi); });
 
+
+  /* ── One life: goals + life in weeks ── */
+  (function () {
+    var cfg = window.SITE_CONFIG || {}, goals = window.LIFE_GOALS || [];
+    var total = cfg.goalsTotal || 112;
+    var done = goals.filter(function (g) { return g.status === "done"; }).length;
+    $("#goalsDone").textContent = done; $("#goalsTotal").textContent = total;
+    setTimeout(function () { $("#goalsBar").style.width = (done / total * 100) + "%"; }, 300);
+    var STATUS = { done: ["Done", "#F2A900"], doing: ["Doing", "#4D91C6"], dropped: ["Dropped", "#E4572E"], todo: ["Next", "rgba(250,240,222,.5)"] };
+    var order = { doing: 0, done: 1, dropped: 2, todo: 3 };
+    var list = $("#goalList");
+    goals.slice().sort(function (a, b) { return order[a.status] - order[b.status] || (b.year || 0) - (a.year || 0); }).slice(0, 8).forEach(function (g) {
+      var row = document.createElement("div");
+      row.style.cssText = "display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid rgba(250,240,222,.2)";
+      var name = document.createElement("span"); name.textContent = g.goal; name.style.fontSize = "17px";
+      if (g.status === "dropped") name.style.textDecoration = "line-through";
+      var tag = document.createElement("span"); tag.className = "mono";
+      tag.style.cssText = "font-size:12px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;color:" + STATUS[g.status][1];
+      tag.textContent = STATUS[g.status][0] + (g.year ? " · " + g.year : "");
+      row.appendChild(name); row.appendChild(tag); list.appendChild(row);
+    });
+
+    var WEEK = 7 * 864e5, birth = new Date((cfg.birthDate || "2005-01-01") + "T00:00:00");
+    var years = cfg.lifespanYears || 80, cols = 52, rows = years;
+    var totalW = cols * rows, lived = Math.max(0, Math.floor((Date.now() - birth) / WEEK));
+    $("#weeksLeft").textContent = Math.max(0, totalW - lived).toLocaleString("en-IN");
+    $("#weeksMeta").textContent = lived.toLocaleString("en-IN") + " lived · " + years + " years";
+    var cv = $("#weeksGrid"), ctx = cv.getContext("2d");
+    function draw() {
+      var w = cv.clientWidth, gap = w > 400 ? 2 : 1, cell = (w - gap * (cols - 1)) / cols;
+      var h = rows * cell + (rows - 1) * gap, dpr = window.devicePixelRatio || 1;
+      cv.style.height = h + "px"; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < totalW; i++) {
+        var x = (i % cols) * (cell + gap), y = Math.floor(i / cols) * (cell + gap);
+        if (i < lived) { ctx.fillStyle = "#FAF0DE"; ctx.fillRect(x, y, cell, cell); }
+        else if (i === lived) { ctx.fillStyle = "#F2A900"; ctx.fillRect(x, y, cell, cell); }
+        else { ctx.strokeStyle = "rgba(250,240,222,.28)"; ctx.lineWidth = 1; ctx.strokeRect(x + .5, y + .5, cell - 1, cell - 1); }
+      }
+    }
+    draw();
+    var ro = new ResizeObserver(draw); ro.observe(cv);
+  })();
+
   /* ── Section switcher (preview only) ── */
-  var SECTIONS = [["marquee", "Marquee"], ["story", "My story"], ["work", "Work"], ["research", "Research"], ["ventures", "Ventures"], ["learn", "Learn"], ["writing", "Writing & Wayback"], ["hire", "Work with me"]];
+  var SECTIONS = [["marquee", "Marquee"], ["life", "One life"], ["story", "My story"], ["work", "Work"], ["research", "Research"], ["ventures", "Ventures"], ["learn", "Learn"], ["writing", "Writing & Wayback"], ["hire", "Work with me"]];
   var KEY = "ss-hidden-sections";
   var hidden = [];
   try { hidden = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { hidden = []; }

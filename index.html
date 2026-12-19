@@ -26,6 +26,7 @@
     <div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
       <a href="#top" style="font-weight: 800; font-size: 24px; letter-spacing: -.02em; text-decoration: none; color: #FAF0DE">suyashshukla.com</a>
       <div class="mono" style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-size: 13px; letter-spacing: .06em; text-transform: uppercase">
+        <a class="navl" href="#life">Life</a>
         <a class="navl" href="#story">Story</a>
         <a class="navl" href="#work">Work</a>
         <a class="navl" href="#research">Research</a>
@@ -171,6 +172,33 @@
       
     </div>
   </div>
+
+
+  <!-- ONE LIFE · MURMUR · life dashboard -->
+  <section id="life" style="background: #00335A; color: #FAF0DE; position: relative; overflow: hidden">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+        <div class="mono" style="font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6">00 · Life dashboard · Tone: reflective</div>
+        <h2 class="cond reveal" style="margin: 0; font-weight: 800; font-size: clamp(64px, 9vw, 136px); line-height: .84; text-transform: uppercase">One life.<br>I want all<br>of it.</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 40px">
+          <div><div class="mono" style="font-size: 64px; font-weight: 600; line-height: 1"><span id="goalsDone">0</span><span style="color: #4D91C6"> / <span id="goalsTotal">112</span></span></div><div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6; margin-top: 8px">Life goals achieved</div></div>
+          <div><div class="mono" style="font-size: 64px; font-weight: 600; line-height: 1; color: #F2A900" id="weeksLeft">0</div><div class="mono" style="font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6; margin-top: 8px">Weeks left, give or take</div></div>
+        </div>
+        <div style="height: 8px; background: rgba(250,240,222,.18)"><div id="goalsBar" style="width: 0; height: 100%; background: #F2A900; transition: width 1.2s cubic-bezier(.2,.8,.2,1)"></div></div>
+        <div id="goalList" style="display: flex; flex-direction: column"></div>
+        <p class="mono" style="margin: 0; font-size: 12px; color: #B3CFE6">Sample goals and birth date for now. The real list of 112 goes in data/goals.js.</p>
+      </div>
+      <div style="flex: 0 1 470px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+        <div class="mono" style="display: flex; justify-content: space-between; gap: 16px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #B3CFE6"><span>My life in weeks</span><span id="weeksMeta"></span></div>
+        <canvas id="weeksGrid" aria-label="Grid of every week in an estimated lifetime, lived weeks filled" role="img" style="width: 100%; display: block"></canvas>
+        <div class="mono" style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 12px; color: #B3CFE6">
+          <span><i style="display: inline-block; width: 10px; height: 10px; background: #FAF0DE; vertical-align: middle; margin-right: 6px"></i>Lived</span>
+          <span><i style="display: inline-block; width: 10px; height: 10px; background: #F2A900; vertical-align: middle; margin-right: 6px"></i>This week</span>
+          <span><i style="display: inline-block; width: 10px; height: 10px; box-shadow: inset 0 0 0 1px rgba(250,240,222,.35); vertical-align: middle; margin-right: 6px"></i>Still to live</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- MY STORY · BINDER -->
   <section id="story" style="position: relative">
@@ -527,6 +555,7 @@
 <button id="secBtn" class="mono sec-btn" type="button" aria-expanded="false" aria-controls="secPanel">Sections</button>
 
 <script src="config.js"></script>
+<script src="data/goals.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

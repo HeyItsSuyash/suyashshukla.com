@@ -18,4 +18,9 @@ window.SITE_CONFIG = {
   adoptPrice: 99,
 
   email: "yolo@suyashshukla.com",
+
+  // Life dashboard. birthDate is only used to count weeks; it is never shown.
+  birthDate: "2005-01-01",    // SAMPLE: replace with the real date (YYYY-MM-DD)
+  lifespanYears: 80,          // the life the weeks grid counts to
+  goalsTotal: 112,
 };
