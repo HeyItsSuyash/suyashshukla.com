@@ -29,6 +29,8 @@
   <div class="ld-row mono"><span>suyashshukla.com</span><span>Loading one life</span></div>
 </div>
 
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence id="wobNoise" type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></svg>
+
 <div id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
 
 <!-- Ribbon: new projects -->
@@ -41,14 +43,16 @@
   </span>
 </a>
 
-<header id="nav" class="nav">
-  <a class="nav-logo" href="#top">suyashshukla.com</a>
-  <span class="nav-role mono">Engineer, researcher, builder</span>
-  <nav class="nav-links mono" aria-label="Sections">
+<header id="nav" class="nav sk">
+  <a class="nav-logo" href="#top" aria-label="suyashshukla.com, back to top">
+    <svg class="nav-face" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c11 0 20 8 20 20s-9 20-20 20S4 35 4 24 13 4 24 4z" fill="#0062AD" stroke="#0A0A0A" stroke-width="3"/><g class="nf-eyes"><ellipse cx="17" cy="20" rx="2.6" ry="3.2" fill="#0A0A0A"/><ellipse cx="31" cy="20" rx="2.6" ry="3.2" fill="#0A0A0A"/></g><path d="M14 27h20q-2 10 -10 10t-10 -10z" fill="#0A0A0A"/><circle cx="18" cy="28.6" r="2" fill="#FAF0DE"/><circle cx="24" cy="28.6" r="2" fill="#FAF0DE"/><circle cx="30" cy="28.6" r="2" fill="#FAF0DE"/></svg>
+    <span>suyashshukla<b>.com</b></span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
     <a href="#featured">New</a><a href="#work">Projects</a><a href="#path">Path</a><a href="#life">Life</a>
   </nav>
-  <span class="nav-time mono"><span class="dot"></span>India <span id="clock">--:--</span></span>
-  <a class="btn ghost nav-cta" href="#hire" data-magnetic data-swirl>Work with me</a>
+  <span class="nav-time mono"><span class="dot"></span><span id="clock">--:--</span> IST</span>
+  <a class="btn hot nav-cta sk" href="#hire" data-magnetic>Work with me</a>
 </header>
 
 <main>
@@ -68,8 +72,8 @@
 <section id="intro" class="intro wrap">
   <p class="intro-text" id="introText">I'm Suyash. I build software people <span class="pic" style="background-image:url(assets/prayukti.jpg)"></span> actually use, write research that gets published, and make tools that teach. Thirty-five projects shipped. Sixty-five to go before I graduate.</p>
   <div class="intro-cta">
-    <a class="btn solid" href="#work" data-magnetic data-swirl>See my projects</a>
-    <a class="btn ghost-ink" href="#hire" data-magnetic data-swirl>Work with me</a>
+    <a class="btn solid sk" href="#work" data-magnetic data-swirl>See my projects</a>
+    <a class="btn ghost-ink sk" href="#hire" data-magnetic data-swirl>Work with me</a>
   </div>
 </section>
 
@@ -77,7 +81,7 @@
 <section id="featured" class="featured">
   <div class="wrap feat-grid">
     <div class="feat-copy">
-      <h2 class="display" data-ledge><span class="lm"><span>Back to</span></span><span class="lm"><span>school</span></span></h2>
+      <h2 class="display" data-ledge><span class="lm"><span>Back to</span></span><span class="lm"><span><span class="hl">school</span></span></span></h2>
       <p class="feat-lead">Your AI agent wrote 400 lines today. Do you know what they do?</p>
       <p>Back to School reads what Claude Code, Cursor or any coding agent built for you, and every morning turns it into one short lesson: the concept behind it, why it works, and how to write it yourself next time.</p>
       <ul class="feat-points">
@@ -85,9 +89,9 @@
         <li><b>Yours</b><span>Built from your own code, not a generic course</span></li>
         <li><b>Agent-native</b><span>Works with Claude Code and other coding agents</span></li>
       </ul>
-      <a class="btn solid" href="mailto:yolo@suyashshukla.com?subject=Back%20to%20School%20waitlist" data-magnetic data-swirl>Join the waitlist</a>
+      <a class="btn solid sk" href="mailto:yolo@suyashshukla.com?subject=Back%20to%20School%20waitlist" data-magnetic data-swirl>Join the waitlist</a>
     </div>
-    <div class="lesson" aria-label="Example of a Back to School lesson" data-ledge>
+    <div class="lesson sk" aria-label="Example of a Back to School lesson" data-ledge>
       <div class="ls-bar mono"><span>back-to-school</span><span>Today · 7:00 AM</span></div>
       <div class="ls-body">
         <p class="mono ls-dim">Yesterday your agent changed 6 files in earnbuddy-api</p>
@@ -109,8 +113,8 @@ await redis.del(`tasks:${userId}`);</code></pre>
       <div class="work-head">
         <h2 class="display"><span class="lm"><span>Projects</span></span></h2>
         <div class="work-ctrl">
-          <button class="arrow" id="prevPage" type="button" aria-label="Previous page" data-swirl>←</button>
-          <button class="arrow" id="nextPage" type="button" aria-label="Next page" data-swirl>→</button>
+          <button class="arrow sk" id="prevPage" type="button" aria-label="Previous page" data-swirl>←</button>
+          <button class="arrow sk" id="nextPage" type="button" aria-label="Next page" data-swirl>→</button>
         </div>
       </div>
       <div class="book" id="book" data-drop="flip">
@@ -154,7 +158,7 @@ await redis.del(`tasks:${userId}`);</code></pre>
 <!-- One life -->
 <section id="life" class="life">
   <div class="wrap">
-    <h2 class="display life-title" data-ledge><span class="lm"><span>One life.</span></span><span class="lm"><span>I want all of it.</span></span></h2>
+    <h2 class="display life-title" data-ledge><span class="lm"><span>One life.</span></span><span class="lm"><span>I want <span class="hl hl-m">all of it.</span></span></span></h2>
     <div class="life-stats">
       <div class="stat"><span class="stat-n"><span id="goalsDone">0</span><small>/<span id="goalsTotal">112</span></small></span><span class="mono">Life goals done</span><span class="bar"><span id="goalsBar"></span></span></div>
       <div class="stat"><span class="stat-n" id="weeksLeft">0</span><span class="mono">Weeks left, if I get 80 years</span></div>
@@ -171,11 +175,11 @@ await redis.del(`tasks:${userId}`);</code></pre>
 
 <footer id="hire" class="foot">
   <div class="wrap">
-    <h2 class="foot-title" data-ledge><span class="lm"><span>Let's build</span></span><span class="lm"><span>something.</span></span></h2>
+    <h2 class="foot-title" data-ledge><span class="lm"><span>Let's build</span></span><span class="lm"><span><span class="hl hl-m">something.</span></span></span></h2>
     <div class="offers">
-      <div class="offer"><span class="mono">Full-time · internship</span><h3>Hire me</h3><p>Full-stack and applied AI roles. Next.js, FastAPI, PostgreSQL, LangGraph.</p><a class="btn ghost" href="mailto:yolo@suyashshukla.com" data-magnetic data-swirl>Let's talk</a></div>
-      <div class="offer"><span class="mono">Freelance · from ₹[YOUR PRICE]</span><h3>Build with me</h3><p>Websites, automations and AI tools for small businesses.</p><a class="btn ghost" href="mailto:yolo@suyashshukla.com?subject=Project" data-magnetic data-swirl>Start a project</a></div>
-      <div class="offer"><span class="mono">30 minutes · ₹[YOUR PRICE]</span><h3>1:1 call</h3><p>Career, college, project or portfolio review.</p><a class="btn ghost" href="#" data-magnetic data-swirl>Book a call</a></div>
+      <div class="offer"><span class="mono">Full-time · internship</span><h3>Hire me</h3><p>Full-stack and applied AI roles. Next.js, FastAPI, PostgreSQL, LangGraph.</p><a class="btn ghost sk" href="mailto:yolo@suyashshukla.com" data-magnetic data-swirl>Let's talk</a></div>
+      <div class="offer"><span class="mono">Freelance · from ₹[YOUR PRICE]</span><h3>Build with me</h3><p>Websites, automations and AI tools for small businesses.</p><a class="btn ghost sk" href="mailto:yolo@suyashshukla.com?subject=Project" data-magnetic data-swirl>Start a project</a></div>
+      <div class="offer"><span class="mono">30 minutes · ₹[YOUR PRICE]</span><h3>1:1 call</h3><p>Career, college, project or portfolio review.</p><a class="btn ghost sk" href="#" data-magnetic data-swirl>Book a call</a></div>
     </div>
     <div class="fund"><span class="mono" id="fundText">This site pays for its own domain</span><span class="bar"><span id="fundBar"></span></span></div>
     <div class="foot-bar mono">

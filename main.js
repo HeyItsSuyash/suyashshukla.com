@@ -34,12 +34,24 @@
     var y = window.scrollY, hb = hero.offsetHeight - 60, ft = foot.getBoundingClientRect().top;
     nav.classList.toggle("on-light", y > hb && ft > 60);
     document.body.classList.toggle("scrolled", y > 40);
-    nav.classList.toggle("hide", y > lastY && y > hb + 200);
+    
     lastY = y;
     if (!reduce && y < hero.offsetHeight) $(".hero-name").style.transform = "translateY(" + (y * 0.35) + "px)";
     revealWords();
   }
   window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ── Boil: the sketch filter redraws itself at 6 fps, like the creatures' pencil lines ── */
+  var wob = document.getElementById("wobNoise"), seeds = [1, 4, 7], si = 0;
+  if (wob && !reduce) setInterval(function () { si = (si + 1) % 3; wob.setAttribute("seed", seeds[si]); }, 166);
+
+  /* ── Hand-drawn scribble under highlighted words ── */
+  $$(".hl").forEach(function (el) {
+    var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("class", "hl-line"); s.setAttribute("viewBox", "0 0 300 24"); s.setAttribute("preserveAspectRatio", "none"); s.setAttribute("aria-hidden", "true");
+    s.innerHTML = '<path d="M4 15c40-8 90-10 150-8s100 4 142-2M18 20c60-5 140-6 262-3"/>';
+    el.appendChild(s);
+  });
 
   /* ── Masked line reveals ── */
   var io = new IntersectionObserver(function (es) {
