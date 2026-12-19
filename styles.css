@@ -425,3 +425,9 @@ body.scrolled .nav { top: 12px; }
 .nav-progress span { display: block; height: 100%; background: var(--mustard); border: 1.5px solid var(--ink); transform: scaleX(0); transform-origin: left; }
 @media (max-width: 1180px) { .nav-status { display: none; } }
 @media (max-width: 900px) { .nav-links { display: none; } }
+
+/* Hero, per Suyash's comments: name lower, no copy, no fade on the photo */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hero-name { top: 200px; }
+.hero-me { -webkit-mask-image: none; mask-image: none; }
+@media (max-width: 900px) { .hero-name { top: 0; } .hero { padding-top: 140px; } }

@@ -64,7 +64,7 @@
   }, { rootMargin: "0px 0px -10% 0px" });
   $$("h1, h2").forEach(function (h) { if ($(".lm", h)) io.observe(h); });
   // the hero title waits for the loader
-  var heroTitle = $(".hero-title");
+  var heroTitle = $(".hero-title") || document.createElement("div");
   io.unobserve(heroTitle);
   var waitHero = setInterval(function () { if (document.body.classList.contains("ready")) { clearInterval(waitHero); setTimeout(function () { heroTitle.classList.add("in"); }, 500); } }, 50);
 
