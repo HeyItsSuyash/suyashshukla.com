@@ -161,11 +161,11 @@ await redis.del(`tasks:${userId}`);</code></pre>
     <h2 class="display life-title" data-ledge><span class="lm"><span>One life.</span></span><span class="lm"><span>I want <span class="hl hl-m">all of it.</span></span></span></h2>
     <div class="life-stats">
       <div class="stat"><span class="stat-n"><span id="goalsDone">0</span><small>/<span id="goalsTotal">112</span></small></span><span class="mono">Life goals done</span><span class="bar"><span id="goalsBar"></span></span></div>
-      <div class="stat"><span class="stat-n" id="weeksLeft">0</span><span class="mono">Weeks left, if I get 80 years</span></div>
+      <div class="stat"><span class="stat-n" id="weeksLeft">0</span><span class="mono">Weeks left, if I get 40 more years</span></div>
     </div>
     <div class="life-grid">
-      <div class="weeks"><canvas id="weeksGrid" aria-label="Life in weeks: each square is one week, one column per year"></canvas>
-        <p class="mono weeks-meta"><span id="weeksMeta"></span><span><i class="lg lived"></i>Lived <i class="lg now"></i>This week <i class="lg left"></i>Left</span></p></div>
+      <div class="weeks"><div class="weeks-box sk"><canvas id="weeksGrid" aria-label="My next 40 years in weeks: each square is one week. Catch the creature on the edge to play a game."></canvas><button class="weeks-tip mono" id="weeksTip" type="button">Catch Bloop to play</button></div>
+        <p class="mono weeks-meta"><span id="weeksMeta"></span><span><i class="lg now"></i>This week <i class="lg left"></i>A week left</span></p></div>
       <ul class="goal-list" id="goalList"></ul>
     </div>
   </div>
@@ -176,12 +176,38 @@ await redis.del(`tasks:${userId}`);</code></pre>
 <footer id="hire" class="foot">
   <div class="wrap">
     <h2 class="foot-title" data-ledge><span class="lm"><span>Let's build</span></span><span class="lm"><span><span class="hl hl-m">something.</span></span></span></h2>
-    <div class="offers">
-      <div class="offer"><span class="mono">Full-time · internship</span><h3>Hire me</h3><p>Full-stack and applied AI roles. Next.js, FastAPI, PostgreSQL, LangGraph.</p><a class="btn ghost sk" href="mailto:yolo@suyashshukla.com" data-magnetic data-swirl>Let's talk</a></div>
-      <div class="offer"><span class="mono">Freelance · from ₹[YOUR PRICE]</span><h3>Build with me</h3><p>Websites, automations and AI tools for small businesses.</p><a class="btn ghost sk" href="mailto:yolo@suyashshukla.com?subject=Project" data-magnetic data-swirl>Start a project</a></div>
-      <div class="offer"><span class="mono">30 minutes · ₹[YOUR PRICE]</span><h3>1:1 call</h3><p>Career, college, project or portfolio review.</p><a class="btn ghost sk" href="#" data-magnetic data-swirl>Book a call</a></div>
+    <div class="vend-wrap">
+      <div class="vend sk" id="vend">
+        <div class="vend-head"><span class="vend-brand">Suyash-o-matic</span><span class="vend-led mono" id="vendLed" aria-live="polite">Pick a snack</span></div>
+        <div class="vend-body">
+          <div class="vend-glass">
+            <div class="vend-shelf">
+              <button class="slot" type="button" data-code="A1" aria-label="A1: Hire me"><span class="item item-box"><b>Hire<br>me</b><i>full-time</i></span><span class="coil"></span><span class="tag mono">A1 · free to ask</span></button>
+              <button class="slot" type="button" data-code="B1" aria-label="B1: Build with me"><span class="item item-can"><b>Build<br>with me</b></span><span class="coil"></span><span class="tag mono">B1 · from ₹[YOUR PRICE]</span></button>
+              <button class="slot" type="button" data-code="C1" aria-label="C1: 1:1 call"><span class="item item-bag"><b>1:1<br>call</b><i>30 min</i></span><span class="coil"></span><span class="tag mono">C1 · ₹[YOUR PRICE]</span></button>
+            </div>
+            <div class="vend-shelf vend-shelf-lo">
+              <button class="slot sold" type="button" data-code="D1" aria-label="D1: Free work"><span class="item item-sold"><b>Free<br>work</b></span><span class="coil"></span><span class="tag mono">D1 · sold out</span></button>
+              <button class="slot sold" type="button" data-code="E1" aria-label="E1: Expo- sure"><span class="item item-sold"><b>Expo-<br>sure</b></span><span class="coil"></span><span class="tag mono">E1 · sold out</span></button>
+              <button class="slot sold" type="button" data-code="F1" aria-label="F1: Logo for ₹500"><span class="item item-sold"><b>Logo for<br>₹500</b></span><span class="coil"></span><span class="tag mono">F1 · sold out</span></button>
+            </div>
+          </div>
+          <div class="vend-side" aria-hidden="true">
+            <div class="vend-keys"><button type="button" tabindex="-1" data-code="A1">A1</button><button type="button" tabindex="-1" data-code="B1">B1</button><button type="button" tabindex="-1" data-code="C1">C1</button><button type="button" tabindex="-1" data-code="D1">D1</button><button type="button" tabindex="-1" data-code="E1">E1</button><button type="button" tabindex="-1" data-code="F1">F1</button></div>
+            <div class="vend-coin"><span class="coin-slot"></span><span class="mono">Domain fund</span><span class="mono coin-n" id="fundText"></span><span class="bar"><span id="fundBar"></span></span></div>
+          </div>
+        </div>
+        <div class="vend-tray"><span class="mono">Push</span><div class="tray-drop" id="trayDrop"></div></div>
+      </div>
+      <div class="receipt" id="receipt" aria-live="polite">
+        <div class="receipt-paper">
+          <p class="mono r-head">Suyash-o-matic · receipt</p>
+          <h3 class="r-name">Nothing vended yet.</h3>
+          <p class="r-note">Pick a code. Your receipt prints here with the next step.</p>
+          <p class="r-picks"><button class="btn ghost" type="button" data-pick="A1">A1 Hire me</button><button class="btn ghost" type="button" data-pick="B1">B1 Build with me</button><button class="btn ghost" type="button" data-pick="C1">C1 1:1 call</button></p>
+        </div>
+      </div>
     </div>
-    <div class="fund"><span class="mono" id="fundText">This site pays for its own domain</span><span class="bar"><span id="fundBar"></span></span></div>
     <div class="foot-bar mono">
       <span>© 2026 Suyash Shukla</span>
       <span class="foot-links"><a href="https://www.linkedin.com/in/heyitssuyash">LinkedIn</a><a href="https://github.com/HeyItsSuyash">GitHub</a><a href="https://x.com/HeyItsSuyash">X</a><a href="mailto:yolo@suyashshukla.com">Email</a></span>
@@ -205,6 +231,8 @@ await redis.del(`tasks:${userId}`);</code></pre>
 
 <script src="config.js"></script>
 <script src="data/goals.js"></script>
+<script src="chomp.js"></script>
+<script src="vend.js"></script>
 <script src="creatures.js"></script>
 <script src="main.js"></script>
 </body>

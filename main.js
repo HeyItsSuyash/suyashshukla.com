@@ -199,7 +199,7 @@
   /* ── One life: goals + life in weeks ── */
   (function () {
     var goals = window.LIFE_GOALS || [], total = cfg.goalsTotal || 112;
-    var done = goals.filter(function (g) { return g.status === "done"; }).length;
+    var done = cfg.goalsDone != null ? cfg.goalsDone : goals.filter(function (g) { return g.status === "done"; }).length;
     $("#goalsDone").textContent = done; $("#goalsTotal").textContent = total;
     var order = { doing: 0, done: 1, dropped: 2, todo: 3 };
     var gl = $("#goalList");
@@ -209,10 +209,7 @@
       var m = document.createElement("span"); m.className = "mono"; m.textContent = g.status === "done" ? (g.year || "Done") : g.status;
       li.appendChild(n); li.appendChild(m); gl.appendChild(li);
     });
-    var born = new Date(cfg.birthDate || "2005-01-01"), years = cfg.lifespanYears || 80;
-    var WEEK = 6048e5, totalW = years * 52, lived = Math.max(0, Math.floor((Date.now() - born) / WEEK));
-    var left = Math.max(0, totalW - lived);
-    $("#weeksMeta").textContent = lived.toLocaleString("en-IN") + " weeks lived · " + years + " years";
+    var left = (cfg.yearsLeft || 40) * 52;
     var lifeIO = new IntersectionObserver(function (es) {
       if (!es[0].isIntersecting) return; lifeIO.disconnect();
       $("#goalsBar").style.width = (done / total * 100) + "%";
@@ -220,17 +217,7 @@
     }, { threshold: .3 });
     lifeIO.observe($("#life"));
     $("#weeksLeft").textContent = reduce ? left.toLocaleString("en-IN") : "0";
-    var cv = $("#weeksGrid"), ctx = cv.getContext("2d");
-    function draw() {
-      // years run left to right, weeks top to bottom: one column per year
-      var w = cv.clientWidth, cols = years, rows = 52, gap = w < 600 ? 1 : 2, cell = (w - gap * (cols - 1)) / cols, h = rows * (cell + gap) - gap, dpr = window.devicePixelRatio || 1;
-      cv.width = w * dpr; cv.height = h * dpr; cv.style.height = h + "px"; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      for (var i = 0; i < totalW; i++) {
-        ctx.fillStyle = i < lived ? "#FAF0DE" : i === lived ? "#F2A900" : "rgba(250,240,222,.16)";
-        ctx.fillRect(Math.floor(i / rows) * (cell + gap), (i % rows) * (cell + gap), cell, cell);
-      }
-    }
-    new ResizeObserver(draw).observe(cv);
+    if (window.ChompGrid) window.ChompGrid($("#weeksGrid"), { weeks: left, tip: $("#weeksTip"), meta: $("#weeksMeta"), reduce: reduce });
   })();
   function countUp(el, to) {
     if (reduce) { el.textContent = to.toLocaleString("en-IN"); return; }
@@ -238,10 +225,7 @@
     (function f(now) { var p = Math.min(1, (now - t0) / 1800), e = 1 - Math.pow(1 - p, 4); el.textContent = Math.round(to * e).toLocaleString("en-IN"); if (p < 1) requestAnimationFrame(f); })(t0);
   }
 
-  /* ── Domain fund ── */
-  var cost = cfg.domainCost || 1199, raised = cfg.raised || 0;
-  $("#fundText").textContent = "This site pays for its own domain · ₹" + raised.toLocaleString("en-IN") + " of ₹" + cost.toLocaleString("en-IN");
-  setTimeout(function () { $("#fundBar").style.width = Math.min(100, raised / cost * 100) + "%"; }, 400);
+  /* Domain fund lives on the vending machine now (vend.js) */
 
   /* ── Section switcher (preview only; delete with its markup before launch) ── */
   var KEY = "ss-hidden-sections", secs = ["intro", "featured", "work", "path", "life"];

@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
 
   // Life dashboard. birthDate is only used to count weeks; it is never shown.
   birthDate: "2005-01-01",    // SAMPLE: replace with the real date (YYYY-MM-DD)
-  lifespanYears: 80,          // the life the weeks grid counts to
+  yearsLeft: 40,              // the weeks grid shows this many years from today
+  goalsDone: 1,               // goals ticked off so far (overrides the count from data/goals.js)
   goalsTotal: 112,
 };
